@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FreshGuide | Community</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>FreshGuide</h1>
+        <p>Your Academic and Campus Guide</p>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="community.html">Community</a>
+            <a href="auth.html?next=community.html">Login</a>
+        </nav>
+    </header>
+
+    <main class="community-container">
+
+        <!-- Ask Question Section -->
+        <section class="ask-question">
+            <h2>Ask the Community</h2>
+            <p>Share your questions and learn from other students.</p>
+
+            <form id="questionForm">
+
+                <input
+                    type="text"
+                    id="questionTitle"
+                    placeholder="Enter your question title"
+                    required
+                >
+
+                <textarea
+                    id="questionDescription"
+                    placeholder="Explain your question..."
+                    required
+                ></textarea>
+
+                <select id="questionCategory" required>
+                    <option value="">Choose a category</option>
+                    <option value="Academic">Academic</option>
+                    <option value="Campus Life">Campus Life</option>
+                    <option value="Study Tips">Study Tips</option>
+                    <option value="General">General</option>
+                </select>
+
+                <button type="submit">Post Question</button>
+
+            </form>
+
+            <p id="questionMessage"></p>
+        </section>
+
+        <!-- Community Questions Section -->
+        <section class="questions-section">
+            <h2>Community Questions</h2>
+
+            <div id="questionsList">
+                Loading questions...
+            </div>
+        </section>
+
+    </main>
+
+    <script src="js/community.js"></script>
+
+</body>
+</html>

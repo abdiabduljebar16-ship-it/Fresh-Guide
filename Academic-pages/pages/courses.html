@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Search the freshman course examples, codes, ECTS values, semesters, and short descriptions.">
+  <title>Freshman courses | Fresh-Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/shared.js" defer></script>
+  <script src="../js/courses.js" defer></script>
+</head>
+<body>
+  <div id="site-header"></div>
+  <main>
+    <section class="page-hero"><div class="container"><p class="eyebrow">JIMMA UNIVERSITY · ACADEMIC INFORMATION</p><h1>Freshman courses</h1><p>Search the freshman course examples, codes, ECTS values, semesters, and short descriptions.</p></div></section>
+    <section class="section container">
+
+    <div class="notice-card"><strong>Academic year: 2024/2025 catalogue research</strong><p>The exact freshman course combination differs among colleges and degree programs. This directory is a guide, not an individual student's registration list.</p></div>
+    <div class="toolbar">
+      <label class="field grow"><span>Search courses</span><input id="course-search" type="search" placeholder="Search by code, title, or description"></label>
+      <label class="field"><span>Semester</span><select id="semester-filter"><option value="all">All semesters</option><option value="1">Semester I</option><option value="2">Semester II</option></select></label>
+    </div>
+    <p id="course-count" class="muted small" aria-live="polite"></p>
+    <div id="course-list" class="course-grid"><div class="loading">Loading courses…</div></div>
+    <div class="notice-card"><strong>Understanding ECTS</strong><p>ECTS represents total student workload, including classroom learning, assignments, homework, and independent study. It is not simply the number of classroom hours.</p></div>
+
+    </section>
+  </main>
+  <div id="site-footer"></div>
+</body>
+</html>

@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FreshGuide | Community</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header class="main-header">
+
+        <div class="navbar">
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon">F</span>
+                <span>Fresh<span class="logo-highlight">Guide</span></span>
+            </a>
+
+            <nav class="main-nav">
+                <a href="index.html">Home</a>
+                <a href="index.html">Academic Guide</a>
+                <a href="courses.html">Courses</a>
+                <a href="community.html" class="active">Community</a>
+                <a href="auth.html?next=community.html" class="login-btn">
+                    Login
+                </a>
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="community-hero">
+
+        <div class="hero-content">
+
+            <span class="hero-label">YOUR CAMPUS. YOUR COMMUNITY.</span>
+
+            <h1>
+                Welcome to <span>FreshGuide</span>
+            </h1>
+
+            <p>
+                Your journey to academic success starts here.
+                Ask questions, share knowledge, and connect
+                with fellow students.
+            </p>
+
+            <a href="#ask-question" class="hero-button">
+                Ask a Question →
+            </a>
+
+        </div>
+
+        <div class="hero-decoration">
+            <div class="decoration-circle circle-one"></div>
+            <div class="decoration-circle circle-two"></div>
+        </div>
+
+    </section>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="community-container">
+
+        <!-- ASK QUESTION SECTION -->
+        <section class="ask-question" id="ask-question">
+
+            <div class="section-heading">
+
+                <span class="section-label">SHARE YOUR KNOWLEDGE</span>
+
+                <h2>Ask the Community</h2>
+
+                <p>
+                    Have a question? Share it with other students
+                    and get helpful answers.
+                </p>
+
+            </div>
+
+            <form id="questionForm">
+
+                <input
+                    type="text"
+                    id="questionTitle"
+                    placeholder="Enter your question title"
+                    required
+                >
+
+                <textarea
+                    id="questionDescription"
+                    placeholder="Explain your question..."
+                    required
+                ></textarea>
+
+                <select id="questionCategory" required>
+
+                    <option value="">Choose a category</option>
+                    <option value="Academic">Academic</option>
+                    <option value="Campus Life">Campus Life</option>
+                    <option value="Study Tips">Study Tips</option>
+                    <option value="General">General</option>
+
+                </select>
+
+                <button type="submit">
+                    Post Question →
+                </button>
+
+            </form>
+
+            <p id="questionMessage"></p>
+
+        </section>
+
+
+        <!-- COMMUNITY QUESTIONS -->
+        <section class="questions-section">
+
+            <div class="section-heading">
+
+                <span class="section-label">STUDENT DISCUSSIONS</span>
+
+                <h2>Community Questions</h2>
+
+                <p>
+                    Explore questions and learn from the
+                    FreshGuide student community.
+                </p>
+
+            </div>
+
+
+            <!-- SEARCH, FILTER AND SORT -->
+            <div class="community-filters">
+
+                <input
+                    type="text"
+                    id="searchQuestions"
+                    placeholder="Search questions..."
+                    aria-label="Search community questions"
+                >
+
+                <select
+                    id="filterCategory"
+                    aria-label="Filter questions by category"
+                >
+                    <option value="All">All Categories</option>
+                    <option value="Academic">Academic</option>
+                    <option value="Campus Life">Campus Life</option>
+                    <option value="Study Tips">Study Tips</option>
+                    <option value="General">General</option>
+                </select>
+
+                <select
+                    id="sortQuestions"
+                    aria-label="Sort community questions"
+                >
+                    <option value="latest">Latest First</option>
+                    <option value="oldest">Oldest First</option>
+                </select>
+
+            </div>
+
+
+            <!-- QUESTIONS DISPLAY -->
+            <div id="questionsList">
+                Loading questions...
+            </div>
+
+
+            <!-- PAGINATION CONTROLS -->
+            <div class="pagination">
+
+                <button
+                    type="button"
+                    id="prevPage"
+                    disabled
+                >
+                    ← Previous
+                </button>
+
+                <span id="pageInfo">
+                    Page 1
+                </span>
+
+                <button
+                    type="button"
+                    id="nextPage"
+                >
+                    Next →
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="community-footer">
+
+        <h3>FreshGuide</h3>
+
+        <p>
+            Guiding students toward academic success
+            and a better campus experience.
+        </p>
+
+        <small>© 2026 FreshGuide. All rights reserved.</small>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="js/community.js"></script>
+
+</body>
+
+</html>

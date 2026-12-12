@@ -1,0 +1,134 @@
+{
+  "academicYear": "2024/2025 Undergraduate Catalogue research",
+  "sourceNote": "Course code, title, ECTS and descriptions are examples from the supplied Freshman Course Information document. Exact course combinations and sometimes codes/ECTS vary by program; verify against the student's own curriculum and Registrar registration information.",
+  "courses": [
+    {
+      "code": "FLEN 1011",
+      "title": "Communicative English Language Skills I",
+      "ects": 5,
+      "semester": 1,
+      "description": "Develops listening, speaking, reading and writing skills, including grammar, vocabulary and communication in different contexts.",
+      "note": "General foundation course appearing in first-year curricula."
+    },
+    {
+      "code": "PHYS 1011",
+      "title": "General Physics",
+      "ects": 5,
+      "semester": 1,
+      "description": "Introduces mechanics, motion, forces, fluids, heat, thermodynamics, waves, optics, electricity and magnetism.",
+      "note": "Course availability depends on the program curriculum."
+    },
+    {
+      "code": "PSYC 1011 / PSCH 1011",
+      "title": "General Psychology",
+      "ects": 5,
+      "semester": 1,
+      "description": "Introduces human behavior and mental processes, including how people think, feel, learn and interact.",
+      "note": "Follow the code printed in the student's own curriculum."
+    },
+    {
+      "code": "MATH 1011",
+      "title": "Mathematics for Natural Sciences",
+      "ects": 5,
+      "semester": 1,
+      "description": "Covers mathematical foundations such as logic, sets, number systems, functions, polynomials, logarithms and analytic geometry.",
+      "note": "Program-specific curriculum determines whether this course applies."
+    },
+    {
+      "code": "LOCT 1011",
+      "title": "Critical Thinking",
+      "ects": 5,
+      "semester": 1,
+      "description": "Introduces logic, arguments, deductive and inductive reasoning, validity, clear language and evaluating arguments.",
+      "note": "Listed in first-year semester I curricula in the supplied research."
+    },
+    {
+      "code": "SPSC 1011",
+      "title": "Physical Fitness",
+      "ects": 0,
+      "semester": 1,
+      "description": "Introduces health-related physical fitness, conditioning, exercise principles and healthy physical activity.",
+      "note": "Catalogue marks this as pass/fail."
+    },
+    {
+      "code": "GEES 1011",
+      "title": "Geography of Ethiopia and the Horn",
+      "ects": 5,
+      "semester": 1,
+      "description": "Studies the geography and physical environment of Ethiopia and the Horn, including landforms, climate, water, soils, wildlife, population and economic activities.",
+      "note": "Listed where included in the relevant program curriculum."
+    },
+    {
+      "code": "GLTR 1012",
+      "title": "Global Trends",
+      "ects": 3,
+      "semester": 1,
+      "description": "Introduces global issues and international relations, helping students understand contemporary challenges and perspectives.",
+      "note": "3 ECTS where listed."
+    },
+    {
+      "code": "FLEN 1012",
+      "title": "Communicative English Language Skills II",
+      "ects": 5,
+      "semester": 2,
+      "description": "Builds on English I and develops sentence construction, paragraph writing and descriptive, narrative, expository and argumentative essays.",
+      "note": "Prerequisite listed in the guide: FLEN 1011."
+    },
+    {
+      "code": "ANTH 1012",
+      "title": "Social Anthropology",
+      "ects": 4,
+      "semester": 2,
+      "description": "Studies human diversity, culture in Ethiopia, social groups, marginalized communities, customary governance and local conflict resolution.",
+      "note": "Program-dependent course."
+    },
+    {
+      "code": "MATH 1041",
+      "title": "Applied Mathematics I",
+      "ects": 5,
+      "semester": 2,
+      "description": "Covers vectors, matrices, limits, continuity, differentiation, integration and their applications.",
+      "note": "Some program tables show 7 ECTS; check the student's specific curriculum."
+    },
+    {
+      "code": "MGMT 1012",
+      "title": "Entrepreneurship",
+      "ects": 5,
+      "semester": 2,
+      "description": "Introduces entrepreneurship, business ideas, marketing, feasibility studies, globalization and the social and legal aspects of starting a business.",
+      "note": "Program-dependent course."
+    },
+    {
+      "code": "EMTE 1012",
+      "title": "Introduction to Emerging Technologies",
+      "ects": 5,
+      "semester": 2,
+      "description": "Introduces technologies such as artificial intelligence, data science, the Internet of Things and augmented reality, and explores their effects on society and business.",
+      "note": "Program-dependent course."
+    },
+    {
+      "code": "MCIE 1012",
+      "title": "Moral and Civic Education",
+      "ects": 4,
+      "semester": 2,
+      "description": "Studies ethical principles, social responsibility, civic engagement and values needed for responsible citizenship.",
+      "note": "Program-dependent course."
+    },
+    {
+      "code": "ECEG 2052",
+      "title": "Computer Programming",
+      "ects": 5,
+      "semester": 2,
+      "description": "Introduces programming concepts and computational problem-solving.",
+      "note": "Appears in some engineering and computing first-year curricula; not universal to every JU program."
+    },
+    {
+      "code": "HIST 1012",
+      "title": "History of Ethiopia and the Horn",
+      "ects": 5,
+      "semester": 2,
+      "description": "Introduces major historical developments in Ethiopia and the Horn and their influence on society and the present.",
+      "note": "5 ECTS where listed."
+    }
+  ]
+}

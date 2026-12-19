@@ -1,60 +1,60 @@
 # FreshGuide Website Sitemap
 
-**Project:** FreshGuide  
-**Institution:** Jimma Institute of Technology  
-**Prepared by:** Student 1 – Project Leader & UI/UX Designer  
-**Phase:** Week 2 – Design
+**Project:** FreshGuide
+**Institution:** Jimma Institute of Technology
+**Prepared by:** Student 1 - Project Leader & UI/UX Designer
+**Version:** Updated to match the implemented website (Week 3)
 
-## 1. Home
-- Welcome section
-- Search bar
-- Important notices
-- Latest community questions
+## Pages and files
 
-## 2. Academic Information
-- Departments
-- Department details
-- Placement GPA information
-- Official information sources
+| Page | File | Main content |
+| --- | --- | --- |
+| Home | `index.html` | Hero with search, Academics, Courses, Campus and Community sections, footer |
+| Departments | `departments.html` | Searchable list of departments |
+| Courses | `courses.html` | Course table with semester filter and ECTS total |
+| GPA and Placement | `gpa.html` | GPA / CGPA calculator, placement info, academic resources |
+| Campus | `campus.html` | Campus map, buildings and facilities, student services |
+| Student Community | `community.html` | Ask a question, browse by topic, recent questions |
+| Login | `login.html` | Login form |
+| Sign Up | `register.html` | Account creation form |
 
-## 3. Courses
-- Freshman courses
-- Semester information
-- Course codes
-- Credit hours
-- Study guidance
+## Structure
 
-## 4. Campus Information
-- Campus map
-- Buildings
-- Facilities
-- Student services
+```
+Home (index.html)
+├── Academics  ──► departments.html, gpa.html, gpa.html#resources
+├── Courses    ──► courses.html
+├── Campus     ──► campus.html#map, #buildings, #services
+├── Community  ──► community.html#share, #discussions, #recent-questions
+├── Login      ──► login.html
+└── Sign Up    ──► register.html
+```
 
-## 5. Student Community
-- Questions
-- Answers
-- Comments
-- Categories
-- Report content
+## Shared files
 
-## 6. User Account
-- Registration
-- Sign in
+| Type | File | Used by |
+| --- | --- | --- |
+| CSS | `css/style.css` | All pages |
+| CSS | `css/auth.css` | All pages |
+| CSS | `css/community.css` | Community, Departments, Courses, GPA, Campus |
+| CSS | `css/pages.css` | Departments, Courses, GPA, Campus |
+| JS | `js/script.js` | All pages (menu, search, active link, login and sign up forms) |
+| JS | `js/community.js` | Community |
+| JS | `js/pages.js` | Departments, Courses, GPA, Campus |
+
+## Not built yet
+
+- Administration (user, content and report management, moderation dashboard)
 - User profile
+- Answers and comments on questions (needs a backend)
+- Official information sources page
 
-## 7. Administration
-- User management
-- Content management
-- Report management
-- Moderation dashboard
+## Design principles
 
-## 8. Design Principles
 - Responsive design
 - Simple navigation
 - Accessible interface
 - Consistent typography and colors
 - Clear separation of official information and peer advice
 
----
-
-**Status:** Initial design – Week 2
+**Status:** Implemented front end - Week 3

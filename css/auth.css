@@ -1,0 +1,148 @@
+/* =========================
+   LOGIN & SIGN UP
+   (load after style.css)
+========================= */
+
+.auth-section {
+    background-color: #F5F7FA;
+    padding: 70px 5%;
+    min-height: calc(100vh - 68px);
+}
+
+.auth-card {
+    max-width: 440px;
+    margin: 0 auto;
+    background-color: #FFFFFF;
+    padding: 36px;
+    border-radius: 10px;
+    border: 1px solid #E5EAF0;
+    box-shadow: 0 4px 15px rgba(23, 54, 83, 0.08);
+}
+
+.auth-card h1 {
+    color: #173653;
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.auth-intro {
+    color: #667085;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    color: #173653;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #D0D7E2;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 15px;
+    color: #263445;
+}
+
+.form-group input[aria-invalid="true"] {
+    border-color: #B42318;
+}
+
+.field-error {
+    color: #B42318;
+    font-size: 13px;
+    margin-top: 5px;
+    min-height: 0;
+}
+
+.field-hint {
+    color: #667085;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.auth-submit {
+    width: 100%;
+    background-color: #16B8F9;
+    color: #173653;
+    border: none;
+    padding: 14px;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.auth-submit:hover {
+    background-color: #0DA5E0;
+}
+
+.form-status {
+    color: #067647;
+    font-size: 14px;
+    margin-top: 14px;
+}
+
+.auth-switch {
+    color: #667085;
+    font-size: 14px;
+    text-align: center;
+    margin-top: 22px;
+}
+
+.auth-switch a {
+    color: #087FA5;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.auth-switch a:hover {
+    color: #173653;
+    text-decoration: underline;
+}
+
+/* Search feedback message (home page) */
+
+.search-message {
+    color: #B42318;
+    font-size: 14px;
+    margin-top: 12px;
+    min-height: 0;
+}
+
+@media (max-width: 576px) {
+    .auth-section {
+        padding: 40px 5%;
+    }
+
+    .auth-card {
+        padding: 26px 22px;
+    }
+}
+
+/* Clickable card titles on the home page */
+
+.academic-card h3 a,
+.course-card h3 a,
+.campus-card h3 a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.academic-card h3 a:hover,
+.course-card h3 a:hover,
+.campus-card h3 a:hover {
+    color: #087FA5;
+    text-decoration: underline;
+}

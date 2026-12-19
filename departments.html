@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore departments and programs at Jimma Institute of Technology.">
+    <title>Departments | FreshGuide</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/auth.css">
+    <link rel="stylesheet" href="css/community.css">
+    <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+<header class="header">
+<nav class="navbar">
+    <a href="index.html#home" class="logo">Fresh<span>Guide</span></a>
+
+    <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu"
+            aria-expanded="false" aria-controls="nav-menu" type="button">
+        <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav-links" id="nav-menu">
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="index.html#academics">Academics</a></li>
+        <li><a href="index.html#courses">Courses</a></li>
+        <li><a href="index.html#campus">Campus</a></li>
+        <li><a href="index.html#community">Community</a></li>
+    </ul>
+
+    <div class="nav-actions">
+        <a href="login.html" class="login-btn">Login</a>
+        <a href="register.html" class="register-btn">Sign Up</a>
+    </div>
+</nav>
+</header>
+
+<main>
+<section class="community-page">
+<div class="page-inner wide">
+    <h1>Departments</h1>
+    <p class="page-intro">Explore the colleges, departments and undergraduate programs at Jimma Institute of Technology.</p>
+    <p class="notice">The departments below are sample entries. Replace them with the official list in <code>js/pages.js</code>.</p>
+
+    <div class="toolbar">
+        <input type="search" id="department-search" placeholder="Search departments" aria-label="Search departments">
+    </div>
+    <p class="result-count" id="result-count" role="status"></p>
+    <div class="item-grid" id="department-list"></div>
+</div>
+</section>
+</main>
+
+<script src="js/script.js"></script>
+<script src="js/pages.js"></script>
+</body>
+</html>

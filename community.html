@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ask questions and read answers from other JIT students on FreshGuide.">
+    <title>Student Community | FreshGuide</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/auth.css">
+    <link rel="stylesheet" href="css/community.css">
+</head>
+<body>
+
+<header class="header">
+<nav class="navbar">
+    <a href="index.html#home" class="logo">Fresh<span>Guide</span></a>
+
+    <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu"
+            aria-expanded="false" aria-controls="nav-menu" type="button">
+        <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav-links" id="nav-menu">
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="index.html#academics">Academics</a></li>
+        <li><a href="index.html#courses">Courses</a></li>
+        <li><a href="index.html#campus">Campus</a></li>
+        <li><a href="index.html#community">Community</a></li>
+    </ul>
+
+    <div class="nav-actions">
+        <a href="login.html" class="login-btn">Login</a>
+        <a href="register.html" class="register-btn">Sign Up</a>
+    </div>
+</nav>
+</header>
+
+<main>
+<section class="community-page">
+<div class="page-inner">
+
+    <h1>Student Community</h1>
+    <p class="page-intro">Ask questions and learn from other students at Jimma Institute of Technology.</p>
+
+    <section class="panel" id="share" aria-labelledby="share-heading">
+        <h2 id="share-heading">Ask a question</h2>
+
+        <form id="question-form" novalidate>
+            <div class="form-group">
+                <label for="q-title">Question</label>
+                <input type="text" id="q-title" name="title" required>
+                <p class="field-error" id="q-title-error" role="alert"></p>
+            </div>
+
+            <div class="form-group">
+                <label for="q-category">Category</label>
+                <select id="q-category" name="category">
+                    <option>Academics</option>
+                    <option>Courses</option>
+                    <option>Campus</option>
+                    <option>Other</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="q-body">Details</label>
+                <textarea id="q-body" name="body" required></textarea>
+                <p class="field-error" id="q-body-error" role="alert"></p>
+            </div>
+
+            <button type="submit" class="auth-submit">Post question</button>
+            <p class="form-status" id="form-status" role="status"></p>
+        </form>
+    </section>
+
+    <section class="panel" id="discussions" aria-labelledby="topics-heading">
+        <h2 id="topics-heading">Browse by topic</h2>
+        <div class="filter-bar">
+            <button type="button" class="filter-btn" data-category="All" aria-pressed="true">All</button>
+            <button type="button" class="filter-btn" data-category="Academics" aria-pressed="false">Academics</button>
+            <button type="button" class="filter-btn" data-category="Courses" aria-pressed="false">Courses</button>
+            <button type="button" class="filter-btn" data-category="Campus" aria-pressed="false">Campus</button>
+            <button type="button" class="filter-btn" data-category="Other" aria-pressed="false">Other</button>
+        </div>
+    </section>
+
+    <section class="panel" id="recent-questions" aria-labelledby="recent-heading">
+        <h2 id="recent-heading">Recent questions</h2>
+        <div id="question-list"></div>
+        <p class="sample-note">Questions marked “Sample student” are examples. Your own questions are saved in this browser only until accounts and a database are added.</p>
+    </section>
+
+</div>
+</section>
+</main>
+
+<script src="js/script.js"></script>
+<script src="js/community.js"></script>
+</body>
+</html>

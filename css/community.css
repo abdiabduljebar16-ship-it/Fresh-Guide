@@ -1,0 +1,155 @@
+/* =========================
+   COMMUNITY PAGE
+   (load after style.css and auth.css)
+========================= */
+
+.community-page {
+    background-color: #F5F7FA;
+    padding: 60px 7% 80px;
+}
+
+.community-page .page-inner {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.community-page h1 {
+    color: #173653;
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.page-intro {
+    color: #667085;
+    font-size: 15px;
+    margin-bottom: 35px;
+}
+
+.panel {
+    background-color: #FFFFFF;
+    border: 1px solid #E5EAF0;
+    border-radius: 10px;
+    padding: 28px;
+    margin-bottom: 30px;
+}
+
+.panel h2 {
+    color: #173653;
+    font-size: 20px;
+    margin-bottom: 18px;
+}
+
+.panel select,
+.panel textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #D0D7E2;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 15px;
+    color: #263445;
+    background-color: #FFFFFF;
+}
+
+.panel textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.panel input[aria-invalid="true"],
+.panel textarea[aria-invalid="true"] {
+    border-color: #B42318;
+}
+
+.panel .form-group input {
+    width: 100%;
+}
+
+/* Category filter */
+
+.filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.filter-btn {
+    background-color: #F5F7FA;
+    color: #173653;
+    border: 1px solid #D0D7E2;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.filter-btn[aria-pressed="true"] {
+    background-color: #173653;
+    color: #FFFFFF;
+    border-color: #173653;
+}
+
+/* Questions */
+
+.question {
+    padding: 20px 0;
+    border-top: 1px solid #E5EAF0;
+}
+
+.question:first-child {
+    border-top: none;
+    padding-top: 0;
+}
+
+.question h3 {
+    color: #173653;
+    font-size: 17px;
+    margin-bottom: 6px;
+}
+
+.question-meta {
+    color: #667085;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.question p {
+    color: #263445;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.answer-note {
+    background-color: #F5F7FA;
+    border-left: 3px solid #16B8F9;
+    padding: 10px 14px;
+    margin-top: 12px;
+    font-size: 13px;
+    color: #667085;
+}
+
+.empty-state {
+    color: #667085;
+    font-size: 14px;
+}
+
+.sample-note {
+    color: #667085;
+    font-size: 13px;
+    margin-top: 6px;
+}
+
+@media (max-width: 576px) {
+    .community-page {
+        padding: 40px 5% 60px;
+    }
+
+    .community-page h1 {
+        font-size: 26px;
+    }
+
+    .panel {
+        padding: 22px 18px;
+    }
+}

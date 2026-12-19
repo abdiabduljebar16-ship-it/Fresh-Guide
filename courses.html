@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse freshman courses by semester with ECTS credits.">
+    <title>Courses | FreshGuide</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/auth.css">
+    <link rel="stylesheet" href="css/community.css">
+    <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+<header class="header">
+<nav class="navbar">
+    <a href="index.html#home" class="logo">Fresh<span>Guide</span></a>
+
+    <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu"
+            aria-expanded="false" aria-controls="nav-menu" type="button">
+        <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav-links" id="nav-menu">
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="index.html#academics">Academics</a></li>
+        <li><a href="index.html#courses">Courses</a></li>
+        <li><a href="index.html#campus">Campus</a></li>
+        <li><a href="index.html#community">Community</a></li>
+    </ul>
+
+    <div class="nav-actions">
+        <a href="login.html" class="login-btn">Login</a>
+        <a href="register.html" class="register-btn">Sign Up</a>
+    </div>
+</nav>
+</header>
+
+<main>
+<section class="community-page">
+<div class="page-inner wide">
+    <h1>Courses</h1>
+    <p class="page-intro">Browse freshman courses by semester, with their ECTS credits.</p>
+    <p class="notice">Course names, codes and credits are sample data. Replace them with the official curriculum in <code>js/pages.js</code>.</p>
+
+    <div class="toolbar">
+        <input type="search" id="course-search" placeholder="Search by course name or code" aria-label="Search courses">
+        <select id="semester-filter" aria-label="Filter by semester">
+            <option>All</option>
+            <option>Semester 1</option>
+            <option>Semester 2</option>
+        </select>
+    </div>
+    <p class="result-count" id="result-count" role="status"></p>
+
+    <div class="table-wrap">
+        <table class="data-table">
+            <thead>
+                <tr><th>Semester</th><th>Course</th><th>Code</th><th>ECTS</th></tr>
+            </thead>
+            <tbody id="course-body"></tbody>
+        </table>
+    </div>
+    <p class="sample-note" id="ects-total"></p>
+</div>
+</section>
+</main>
+
+<script src="js/script.js"></script>
+<script src="js/pages.js"></script>
+</body>
+</html>

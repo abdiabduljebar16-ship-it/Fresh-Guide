@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Campus map, buildings, facilities and student services.">
+    <title>Campus | FreshGuide</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/auth.css">
+    <link rel="stylesheet" href="css/community.css">
+    <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+<header class="header">
+<nav class="navbar">
+    <a href="index.html#home" class="logo">Fresh<span>Guide</span></a>
+
+    <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu"
+            aria-expanded="false" aria-controls="nav-menu" type="button">
+        <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav-links" id="nav-menu">
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="index.html#academics">Academics</a></li>
+        <li><a href="index.html#courses">Courses</a></li>
+        <li><a href="index.html#campus">Campus</a></li>
+        <li><a href="index.html#community">Community</a></li>
+    </ul>
+
+    <div class="nav-actions">
+        <a href="login.html" class="login-btn">Login</a>
+        <a href="register.html" class="register-btn">Sign Up</a>
+    </div>
+</nav>
+</header>
+
+<main>
+<section class="community-page">
+<div class="page-inner wide">
+    <h1>Campus</h1>
+    <p class="page-intro">Find your way around campus and learn what student services are available.</p>
+    <p class="notice">The map, buildings and services are placeholders until the official campus information is added in <code>js/pages.js</code> and this file.</p>
+
+    <section class="panel" id="map" aria-labelledby="map-heading">
+        <h2 id="map-heading">Campus map</h2>
+        <div class="map-placeholder" role="img" aria-label="Campus map placeholder">
+            Campus map goes here. Add an image to assets/images/ and replace this box with an img tag.
+        </div>
+    </section>
+
+    <section class="panel" id="buildings" aria-labelledby="buildings-heading">
+        <h2 id="buildings-heading">Buildings and facilities</h2>
+        <div class="toolbar">
+            <input type="search" id="building-search" placeholder="Search buildings and facilities" aria-label="Search buildings">
+        </div>
+        <p class="result-count" id="result-count" role="status"></p>
+        <div class="item-grid" id="building-list"></div>
+    </section>
+
+    <section class="panel" id="services" aria-labelledby="services-heading">
+        <h2 id="services-heading">Student services</h2>
+        <ul class="plain-list">
+            <li>Registrar: registration, grades and documents</li>
+            <li>Library: books and study space</li>
+            <li>Dormitory and cafeteria services</li>
+            <li>Health and counseling services</li>
+        </ul>
+        <p class="sample-note">Sample list. Add the real offices, locations and contact details.</p>
+    </section>
+</div>
+</section>
+</main>
+
+<script src="js/script.js"></script>
+<script src="js/pages.js"></script>
+</body>
+</html>

@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="FreshGuide helps JIT students find academic information, campus resources and student discussions.">
+
+    <title>FreshGuide | Jimma Institute of Technology</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/auth.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+
+        <nav class="navbar">
+
+            <!-- Logo -->
+            <a href="#home" class="logo">
+                Fresh<span>Guide</span>
+            </a>
+
+            <!-- Hamburger Button -->
+            <button
+                class="menu-toggle"
+                id="menu-toggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="nav-menu"
+                type="button"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <!-- Navigation Links -->
+            <ul class="nav-links" id="nav-menu">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#academics">Academics</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#campus">Campus</a></li>
+                <li><a href="#community">Community</a></li>
+            </ul>
+
+            <!-- Authentication Links -->
+            <div class="nav-actions">
+                <a href="login.html" class="login-btn">Login</a>
+                <a href="register.html" class="register-btn">Sign Up</a>
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+
+                <p class="hero-subtitle">
+                    JIMMA INSTITUTE OF TECHNOLOGY
+                </p>
+
+                <h1>
+                    Welcome to <span>FreshGuide</span>
+                </h1>
+
+                <p class="hero-description">
+                    Your guide to academic information, campus resources
+                    and student community at Jimma Institute of Technology.
+                </p>
+
+                <!-- Search Form -->
+                <form class="search-form" id="search-form">
+                    <input
+                        type="search"
+                        id="search-input"
+                        placeholder="What are you looking for?"
+                        aria-label="Search FreshGuide"
+                    >
+
+                    <button type="submit">
+                        Search
+                    </button>
+                </form>
+
+                <p class="hero-note">
+                    Explore. Learn. Connect.
+                </p>
+
+            </div>
+        </section>
+
+
+        <!-- Academic Information Section -->
+        <section id="academics" class="academic-section">
+
+            <div class="section-heading">
+                <p class="section-subtitle">LEARN AND GROW</p>
+
+                <h2>Academic Information</h2>
+
+                <p>
+                    Find the academic resources you need to plan
+                    and succeed in your university journey.
+                </p>
+            </div>
+
+            <div class="academic-container">
+
+                <!-- Departments Card -->
+                <article class="academic-card">
+                    <div class="card-icon">01</div>
+
+                    <h3><a href="departments.html">Departments</a></h3>
+
+                    <p>
+                        Explore colleges, departments and undergraduate
+                        programs available at Jimma Institute of Technology.
+                    </p>
+                </article>
+
+                <!-- GPA Card -->
+                <article class="academic-card">
+                    <div class="card-icon">02</div>
+
+                    <h3><a href="gpa.html">GPA &amp; Placement</a></h3>
+
+                    <p>
+                        Learn about GPA calculation, academic performance
+                        and department placement requirements.
+                    </p>
+                </article>
+
+                <!-- Academic Resources Card -->
+                <article class="academic-card">
+                    <div class="card-icon">03</div>
+
+                    <h3><a href="gpa.html#resources">Academic Resources</a></h3>
+
+                    <p>
+                        Find useful academic information to help you
+                        understand and manage your university studies.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- Courses Section -->
+        <section id="courses" class="courses-section">
+
+            <div class="section-heading">
+                <p class="section-subtitle">PLAN YOUR STUDIES</p>
+
+                <h2>Explore Courses</h2>
+
+                <p>
+                    Discover course information and understand
+                    your academic curriculum.
+                </p>
+            </div>
+
+            <div class="courses-container">
+
+                <article class="course-card">
+                    <h3><a href="courses.html">Course Catalog</a></h3>
+                    <p>
+                        Explore available courses and their descriptions.
+                    </p>
+                </article>
+
+                <article class="course-card">
+                    <h3><a href="courses.html">Semester Structure</a></h3>
+                    <p>
+                        Understand how courses are organized
+                        throughout your academic semesters.
+                    </p>
+                </article>
+
+                <article class="course-card">
+                    <h3><a href="courses.html">Credit Information</a></h3>
+                    <p>
+                        Learn about course credits and their
+                        role in your academic progress.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- Campus Information Section -->
+        <section id="campus" class="campus-section">
+
+            <div class="section-heading">
+                <p class="section-subtitle">DISCOVER YOUR CAMPUS</p>
+
+                <h2>Campus Information</h2>
+
+                <p>
+                    Explore campus buildings, facilities and
+                    student services at Jimma Institute of Technology.
+                </p>
+            </div>
+
+            <div class="campus-container">
+
+                <!-- Campus Map -->
+                <article class="campus-card">
+                    <div class="campus-number">01</div>
+
+                    <h3><a href="campus.html#map">Campus Map</a></h3>
+
+                    <p>
+                        Find your way around campus and discover
+                        important locations.
+                    </p>
+                </article>
+
+                <!-- Buildings -->
+                <article class="campus-card">
+                    <div class="campus-number">02</div>
+
+                    <h3><a href="campus.html#buildings">Buildings</a></h3>
+
+                    <p>
+                        Explore academic buildings and other
+                        important campus locations.
+                    </p>
+                </article>
+
+                <!-- Student Services -->
+                <article class="campus-card">
+                    <div class="campus-number">03</div>
+
+                    <h3><a href="campus.html#services">Student Services</a></h3>
+
+                    <p>
+                        Discover available student facilities
+                        and support services.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- Student Community Section -->
+        <section id="community" class="community-section">
+
+            <div class="section-heading">
+                <p class="section-subtitle">CONNECT WITH STUDENTS</p>
+
+                <h2>Student Community</h2>
+
+                <p>
+                    Connect with fellow students, ask questions
+                    and share your university experiences.
+                </p>
+            </div>
+
+            <div class="community-container">
+
+                <!-- Recent Questions -->
+                <article class="community-card">
+                    <div class="community-icon">01</div>
+
+                    <h3>Recent Questions</h3>
+
+                    <p>
+                        Explore questions asked by other students
+                        and find helpful answers.
+                    </p>
+
+                    <a href="community.html#recent-questions" class="community-link">
+                        Explore Questions →
+                    </a>
+                </article>
+
+                <!-- Discussions -->
+                <article class="community-card">
+                    <div class="community-icon">02</div>
+
+                    <h3>Student Discussions</h3>
+
+                    <p>
+                        Join discussions and exchange ideas
+                        with the student community.
+                    </p>
+
+                    <a href="community.html#discussions" class="community-link">
+                        Join Discussions →
+                    </a>
+                </article>
+
+                <!-- Share Knowledge -->
+                <article class="community-card">
+                    <div class="community-icon">03</div>
+
+                    <h3>Share Your Knowledge</h3>
+
+                    <p>
+                        Help other students by sharing
+                        your knowledge and experiences.
+                    </p>
+
+                    <a href="community.html#share" class="community-link">
+                        Share Knowledge →
+                    </a>
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer Section -->
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <!-- About FreshGuide -->
+            <div class="footer-about">
+                <a href="#home" class="footer-logo">
+                    Fresh<span>Guide</span>
+                </a>
+
+                <p>
+                    Your guide to academic information,
+                    campus resources and student community
+                    at Jimma Institute of Technology.
+                </p>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#academics">Academics</a></li>
+                    <li><a href="#courses">Courses</a></li>
+                    <li><a href="#campus">Campus</a></li>
+                    <li><a href="#community">Community</a></li>
+                </ul>
+            </div>
+
+            <!-- Resources -->
+            <div class="footer-links">
+                <h3>Resources</h3>
+
+                <ul>
+                    <li><a href="departments.html">Departments</a></li>
+                    <li><a href="gpa.html">GPA Information</a></li>
+                    <li><a href="courses.html">Course Catalog</a></li>
+                    <li><a href="campus.html#map">Campus Map</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact -->
+            <div class="footer-contact">
+                <h3>Contact</h3>
+
+                <p>Jimma Institute of Technology</p>
+                <p>Jimma, Ethiopia</p>
+            </div>
+
+        </div>
+
+        <!-- Copyright -->
+        <div class="footer-bottom">
+            <p>
+                &copy; 2026 FreshGuide.
+                All rights reserved.
+            </p>
+        </div>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>

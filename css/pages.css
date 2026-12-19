@@ -1,0 +1,231 @@
+/* =========================
+   INFORMATION PAGES
+   (load after style.css, auth.css, community.css)
+========================= */
+
+.community-page .page-inner.wide {
+    max-width: 1000px;
+}
+
+.notice {
+    background-color: #FFFFFF;
+    border: 1px solid #E5EAF0;
+    border-left: 4px solid #16B8F9;
+    border-radius: 6px;
+    padding: 14px 18px;
+    color: #263445;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+.toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.toolbar input,
+.toolbar select {
+    flex: 1;
+    min-width: 180px;
+    padding: 12px 14px;
+    border: 1px solid #D0D7E2;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 15px;
+    color: #263445;
+    background-color: #FFFFFF;
+}
+
+/* Card grid */
+
+.item-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.item-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E5EAF0;
+    border-radius: 10px;
+    padding: 22px;
+}
+
+.item-card h3 {
+    color: #173653;
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.item-card p {
+    color: #667085;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.tag {
+    display: inline-block;
+    background-color: #E6F7FE;
+    color: #087FA5;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 12px;
+    margin-bottom: 10px;
+}
+
+/* Tables */
+
+.table-wrap {
+    overflow-x: auto;
+    background-color: #FFFFFF;
+    border: 1px solid #E5EAF0;
+    border-radius: 10px;
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.data-table th,
+.data-table td {
+    text-align: left;
+    padding: 12px 16px;
+    border-bottom: 1px solid #E5EAF0;
+    white-space: nowrap;
+}
+
+.data-table td:nth-child(2) {
+    white-space: normal;
+    min-width: 200px;
+}
+
+.data-table th {
+    color: #173653;
+    background-color: #F5F7FA;
+}
+
+.data-table tr:last-child td {
+    border-bottom: none;
+}
+
+.result-count {
+    color: #667085;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+/* GPA calculator */
+
+.gpa-row {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr auto;
+    gap: 10px;
+    margin-bottom: 10px;
+    align-items: center;
+}
+
+.gpa-row input,
+.gpa-row select {
+    width: 100%;
+    padding: 11px 12px;
+    border: 1px solid #D0D7E2;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 14px;
+    color: #263445;
+    background-color: #FFFFFF;
+}
+
+.btn-secondary {
+    background-color: #FFFFFF;
+    color: #173653;
+    border: 1px solid #173653;
+    padding: 10px 16px;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-secondary:hover {
+    background-color: #F5F7FA;
+}
+
+.btn-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.btn-row .auth-submit {
+    width: auto;
+    padding: 12px 24px;
+}
+
+.gpa-result {
+    margin-top: 20px;
+    padding: 16px 18px;
+    background-color: #F5F7FA;
+    border-radius: 6px;
+    color: #173653;
+    font-size: 15px;
+}
+
+.gpa-result strong {
+    font-size: 22px;
+}
+
+.prior-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 18px;
+}
+
+.plain-list {
+    padding-left: 20px;
+    color: #263445;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* Map placeholder */
+
+.map-placeholder {
+    background-color: #E5EAF0;
+    border: 2px dashed #9AA7B8;
+    border-radius: 10px;
+    min-height: 260px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    color: #667085;
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    .item-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gpa-row {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .gpa-row .gpa-name {
+        grid-column: 1 / -1;
+    }
+
+    .prior-grid {
+        grid-template-columns: 1fr;
+    }
+}

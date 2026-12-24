@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JiT Campus Guide</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+    <link rel="stylesheet" href="campus-map.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2>FreshGuide</h2>
+            <div class="nav-links">
+                <a href="#">Home</a>
+                <a href="#map">Campus Map</a>
+                <a href="#facilities">Facilities</a>
+                <a href="#services">Student Services</a>
+            </div>
+        </nav>
+    </header>
+
+   
+<main>
+
+    <!-- Campus Map Introduction -->
+    <section class="hero">
+        <h1>Explore JiT Campus</h1>
+        <p>
+            Find important buildings, facilities and student
+            services at Jimma Institute of Technology.
+        </p>
+    </section>
+
+    <!-- Interactive Campus Map -->
+    <section class="map-section" id="map">
+
+        <div class="section-heading">
+            <h2>Campus Map</h2>
+            <p>Explore important locations around JiT.</p>
+        </div>
+
+        <div id="campusMap"></div>
+
+
+    </section>
+
+
+
+    <!-- Building Search and Filters -->
+    <section class="search-section" id="buildings">
+
+        <div class="section-heading">
+            <h2>Find Your Destination</h2>
+            <p>Search for buildings and filter by category.</p>
+        </div>
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search for a building or facility..."
+            aria-label="Search buildings and facilities">
+
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-category="All">
+                All
+            </button>
+
+            <button class="filter-btn" data-category="Academic">
+                Academic
+            </button>
+
+            <button class="filter-btn" data-category="Administrative">
+                Administrative
+            </button>
+
+            <button class="filter-btn" data-category="Student Services">
+                Student Services
+            </button>
+
+            <button class="filter-btn" data-category="Sports">
+                Sports
+            </button>
+        </div>
+
+    </section>
+
+    <!-- Building and Facility Cards -->
+    <section class="facilities" id="facilities">
+
+        <div class="section-heading">
+            <h2>Buildings and Facilities</h2>
+            <p>Discover important places around the campus.</p>
+        </div>
+
+        <div class="card-container" id="buildingList">
+            <!-- JavaScript will display building cards here -->
+        </div>
+
+    </section>
+
+    <!-- Student Services -->
+    <section class="services" id="services">
+
+        <div class="section-heading">
+            <h2>Student Services</h2>
+            <p>
+                Find information about important services
+                available to JiT students.
+            </p>
+        </div>
+
+        <p>
+            Information about registration, academic resources,
+            accommodation and other student services will
+            be provided here.
+        </p>
+
+    </section>
+
+
+    </main>
+
+    <footer>
+        <p>FreshGuide | Jimma Institute of Technology</p>
+        <p>Helping freshmen navigate university life.</p>
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="campus-map.js"></script>
+
+</body>
+</html>

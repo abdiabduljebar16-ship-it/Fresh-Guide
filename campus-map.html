@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>JiT Campus Guide</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
     <link rel="stylesheet" href="campus-map.css">
 </head>
 <body>
@@ -21,121 +22,104 @@
         </nav>
     </header>
 
-    <main>
+   
+<main>
 
-        <section class="hero">
-            <h1>Explore JiT Campus</h1>
-            <p>
-                Find important buildings, facilities and student
-                services at Jimma Institute of Technology.
-            </p>
+    <!-- Campus Map Introduction -->
+    <section class="hero">
+        <h1>Explore JiT Campus</h1>
+        <p>
+            Find important buildings, facilities and student
+            services at Jimma Institute of Technology.
+        </p>
+    </section>
 
-            <a href="#map" class="hero-btn">Explore Campus</a>
-        </section>
+    <!-- Interactive Campus Map -->
+    <section class="map-section" id="map">
 
-        <section class="search-section">
+        <div class="section-heading">
+            <h2>Campus Map</h2>
+            <p>Explore important locations around JiT.</p>
+        </div>
+
+        <div id="campusMap"></div>
+
+
+    </section>
+
+
+
+    <!-- Building Search and Filters -->
+    <section class="search-section" id="buildings">
+
+        <div class="section-heading">
             <h2>Find Your Destination</h2>
+            <p>Search for buildings and filter by category.</p>
+        </div>
 
-            <input
-                type="text"
-                placeholder="Search for a building or facility..."
-                disabled
-            >
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search for a building or facility..."
+            aria-label="Search buildings and facilities">
 
-            <small>Search functionality will be added later.</small>
-        </section>
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-category="All">
+                All
+            </button>
 
-        <section class="map-section" id="map">
+            <button class="filter-btn" data-category="Academic">
+                Academic
+            </button>
 
-            <div class="section-heading">
-                <h2>Campus Map</h2>
-                <p>Explore the important locations around JiT.</p>
-            </div>
+            <button class="filter-btn" data-category="Administrative">
+                Administrative
+            </button>
 
-            <div class="map-placeholder">
-                <div class="map-content">
-                    <span class="map-icon">📍</span>
-                    <h3>JiT Campus Map</h3>
-                    <p>
-                        The official campus map will be added
-                        after collecting and verifying the
-                        university's building information.
-                    </p>
+            <button class="filter-btn" data-category="Student Services">
+                Student Services
+            </button>
 
-                    <a
-                        href="https://www.google.com/maps/search/?api=1&query=Jimma+Institute+of+Technology"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >
-                        View JiT on Google Maps
-                    </a>
-                </div>
-            </div>
+            <button class="filter-btn" data-category="Sports">
+                Sports
+            </button>
+        </div>
 
-        </section>
+    </section>
 
-        <section class="facilities" id="facilities">
+    <!-- Building and Facility Cards -->
+    <section class="facilities" id="facilities">
 
-            <div class="section-heading">
-                <h2>Important Campus Facilities</h2>
-                <p>Discover important places around the campus.</p>
-            </div>
+        <div class="section-heading">
+            <h2>Buildings and Facilities</h2>
+            <p>Discover important places around the campus.</p>
+        </div>
 
-            <div class="card-container">
+        <div class="card-container" id="buildingList">
+            <!-- JavaScript will display building cards here -->
+        </div>
 
-                <div class="facility-card">
-                    <span>📚</span>
-                    <h3>Library</h3>
-                    <p>Academic resources and study facilities.</p>
-                    <small>Location: To be verified</small>
-                </div>
+    </section>
 
-                <div class="facility-card">
-                    <span>🏢</span>
-                    <h3>Administration</h3>
-                    <p>Administrative and institutional services.</p>
-                    <small>Location: To be verified</small>
-                </div>
+    <!-- Student Services -->
+    <section class="services" id="services">
 
-                <div class="facility-card">
-                    <span>🍽️</span>
-                    <h3>Student Cafeteria</h3>
-                    <p>Dining facilities for university students.</p>
-                    <small>Location: To be verified</small>
-                </div>
-
-                <div class="facility-card">
-                    <span>🏠</span>
-                    <h3>Student Dormitories</h3>
-                    <p>Student accommodation facilities.</p>
-                    <small>Location: To be verified</small>
-                </div>
-
-                <div class="facility-card">
-                    <span>🏥</span>
-                    <h3>Student Clinic</h3>
-                    <p>Student health-related facilities.</p>
-                    <small>Location: To be verified</small>
-                </div>
-
-                <div class="facility-card">
-                    <span>💻</span>
-                    <h3>Computer Facilities</h3>
-                    <p>Academic computer and laboratory facilities.</p>
-                    <small>Location: To be verified</small>
-                </div>
-
-            </div>
-        </section>
-
-        <section class="services" id="services">
+        <div class="section-heading">
             <h2>Student Services</h2>
             <p>
-                Information about registration, academic resources,
-                accommodation and other student services will
-                be provided here.
+                Find information about important services
+                available to JiT students.
             </p>
-        </section>
+        </div>
+
+        <p>
+            Information about registration, academic resources,
+            accommodation and other student services will
+            be provided here.
+        </p>
+
+    </section>
+
 
     </main>
 
@@ -143,6 +127,9 @@
         <p>FreshGuide | Jimma Institute of Technology</p>
         <p>Helping freshmen navigate university life.</p>
     </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="campus-map.js"></script>
 
 </body>
 </html>

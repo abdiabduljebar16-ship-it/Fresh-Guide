@@ -1,4 +1,28 @@
 
+/* =====================================
+   1. FRESHGUIDE DESIGN SYSTEM
+===================================== */
+
+:root {
+    --primary: #173653;
+    --secondary: #16B8F9;
+    --accent: #16B8F9;
+
+    --background: #F5F7FA;
+    --white: #FFFFFF;
+
+    --text: #263445;
+    --muted: #718096;
+    --border: #E2E8F0;
+
+    --shadow: 0 8px 25px rgba(23, 54, 83, 0.08);
+    --radius: 10px;
+}
+
+/* =====================================
+   2. GLOBAL STYLES
+===================================== */
+
 * {
     margin: 0;
     padding: 0;
@@ -7,247 +31,447 @@
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 90px;
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background-color: #f5f7fb;
-    color: #263238;
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--background);
+    color: var(--text);
+    line-height: 1.7;
 }
 
-/* Navigation */
+/* =====================================
+   3. NAVIGATION
+===================================== */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: var(--white);
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.06);
+}
 
 .navbar {
+    max-width: 1250px;
+    margin: auto;
+    padding: 18px 5%;
+
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 20px 8%;
-    background-color: white;
 }
 
 .navbar h2 {
-    color: #176b57;
+    color: var(--primary);
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: -1px;
 }
 
 .nav-links {
     display: flex;
-    gap: 25px;
+    align-items: center;
+    gap: 30px;
 }
 
 .nav-links a {
     text-decoration: none;
-    color: #333;
+    color: var(--text);
+    font-size: 15px;
     font-weight: 600;
+    transition: color 0.3s ease;
 }
 
 .nav-links a:hover {
-    color: #176b57;
+    color: var(--secondary);
 }
 
-/* Hero */
+/* =====================================
+   4. HERO SECTION
+===================================== */
 
 .hero {
     text-align: center;
     padding: 90px 20px;
-    background-color: #176b57;
-    color: white;
+
+    background: linear-gradient(
+        120deg,
+        #173653,
+        #176b9a
+    );
+
+    color: var(--white);
 }
 
 .hero h1 {
-    font-size: 42px;
-    margin-bottom: 15px;
+    font-size: clamp(34px, 5vw, 54px);
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 20px;
 }
 
 .hero p {
-    margin-bottom: 30px;
-    line-height: 1.7;
+    max-width: 650px;
+    margin: 0 auto;
+    font-size: 17px;
+    color: #E4F3FA;
 }
 
-.hero-btn {
-    display: inline-block;
-    padding: 13px 25px;
-    background-color: white;
-    color: #176b57;
-    text-decoration: none;
-    border-radius: 6px;
-    font-weight: bold;
-}
-
-/* Search */
+/* =====================================
+   5. SEARCH SECTION
+===================================== */
 
 .search-section {
+    max-width: 1000px;
+    margin: 55px auto;
+    padding: 0 20px;
     text-align: center;
-    padding: 45px 20px;
 }
 
 .search-section input {
     display: block;
-    width: 60%;
-    max-width: 600px;
-    padding: 15px;
-    margin: 20px auto 10px;
-    border: 1px solid #ccc;
-    border-radius: 7px;
+    width: 100%;
+    max-width: 650px;
+
+    margin: 20px auto;
+    padding: 16px 20px;
+
+    border: 1px solid var(--border);
+    border-radius: 10px;
+
+    background-color: var(--white);
+    font-family: inherit;
     font-size: 15px;
+
+    outline: none;
+    transition: border-color 0.3s ease,
+                box-shadow 0.3s ease;
 }
 
-.search-section small {
-    color: #777;
+.search-section input:focus {
+    border-color: var(--secondary);
+    box-shadow: 0 0 0 3px rgba(22, 184, 249, 0.15);
 }
 
-/* General section heading */
+.search-section input::placeholder {
+    color: #A0AEC0;
+}
+
+/* =====================================
+   6. CATEGORY FILTER BUTTONS
+===================================== */
+
+.filter-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.filter-btn {
+    padding: 10px 18px;
+
+    border: 1px solid var(--border);
+    border-radius: 8px;
+
+    background-color: var(--white);
+    color: var(--text);
+
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 500;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+.filter-btn:hover {
+    background-color: #E8F6FD;
+    border-color: var(--secondary);
+    transform: translateY(-2px);
+}
+
+.filter-btn.active {
+    background-color: var(--primary);
+    color: var(--white);
+    border-color: var(--primary);
+}
+
+/* Keyboard accessibility */
+
+.filter-btn:focus-visible,
+.search-section input:focus-visible {
+    outline: 3px solid var(--secondary);
+    outline-offset: 3px;
+}
+
+/* =====================================
+   7. SECTION HEADINGS
+===================================== */
 
 .section-heading {
     text-align: center;
-    margin-bottom: 30px;
+    margin-bottom: 40px;
 }
 
 .section-heading h2 {
-    margin-bottom: 10px;
+    color: var(--primary);
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 8px;
 }
 
 .section-heading p {
-    color: #777;
+    color: var(--muted);
+    font-size: 16px;
 }
 
-/* Map */
+/* =====================================
+   8. CAMPUS MAP
+===================================== */
 
 .map-section {
-    padding: 45px 8%;
+    padding: 65px 8%;
 }
 
 .map-placeholder {
-    min-height: 350px;
-    background-color: #e0e9e5;
-    border: 2px dashed #176b57;
-    border-radius: 12px;
+    min-height: 400px;
+    padding: 35px;
+
     display: flex;
-    align-items: center;
     justify-content: center;
+    align-items: center;
+
     text-align: center;
-    padding: 30px;
+
+    background-color: #EAF4FA;
+    border: 2px dashed #9BCDE5;
+    border-radius: var(--radius);
 }
 
 .map-icon {
-    font-size: 45px;
+    font-size: 52px;
 }
 
 .map-content h3 {
+    color: var(--primary);
+    font-size: 24px;
     margin: 15px 0;
 }
 
 .map-content p {
-    max-width: 450px;
-    line-height: 1.6;
-    margin-bottom: 20px;
+    max-width: 480px;
+    margin: 0 auto 25px;
+    color: #566B7A;
+    line-height: 1.8;
 }
 
 .map-content a {
     display: inline-block;
-    background-color: #176b57;
-    color: white;
-    padding: 12px 20px;
-    border-radius: 6px;
+
+    background-color: var(--secondary);
+    color: var(--white);
+
+    padding: 13px 23px;
+    border-radius: 8px;
+
     text-decoration: none;
+    font-weight: 600;
+
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
 }
 
-/* Facilities */
+.map-content a:hover {
+    background-color: var(--primary);
+    transform: translateY(-3px);
+}
+
+/* =====================================
+   9. BUILDINGS AND FACILITIES
+===================================== */
 
 .facilities {
-    padding: 50px 8%;
+    padding: 65px 8%;
 }
 
 .card-container {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 22px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
 }
 
 .facility-card {
-    background-color: white;
-    padding: 25px;
-    border-radius: 10px;
-    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
-    transition: 0.3s;
+    background-color: var(--white);
+    padding: 30px;
+
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+
+    box-shadow: var(--shadow);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
 }
 
 .facility-card:hover {
     transform: translateY(-5px);
-}
-
-.facility-card span {
-    font-size: 35px;
+    box-shadow: 0 15px 30px rgba(23, 54, 83, 0.13);
 }
 
 .facility-card h3 {
-    margin: 15px 0 10px;
+    color: var(--primary);
+    font-size: 20px;
+    margin-bottom: 10px;
 }
 
 .facility-card p {
-    color: #666;
-    line-height: 1.6;
+    color: var(--muted);
+    line-height: 1.7;
     margin-bottom: 15px;
 }
 
 .facility-card small {
-    color: #176b57;
+    color: var(--secondary);
+    font-weight: 600;
 }
-
-/* Services */
+.facility-card.selected {
+    outline: 3px solid #16B8F9;
+    outline-offset: 3px;
+}
+/* =====================================
+   10. STUDENT SERVICES
+===================================== */
 
 .services {
     text-align: center;
-    background-color: white;
-    padding: 55px 10%;
+    background-color: var(--white);
+    padding: 75px 10%;
+}
+
+.services h2 {
+    color: var(--primary);
+    font-size: 30px;
 }
 
 .services p {
-    margin-top: 15px;
-    color: #666;
-    line-height: 1.7;
-}
+    max-width: 750px;
+    margin: 18px auto 0;
 
-/* Footer */
-
-footer {
-    background-color: #173d35;
-    color: white;
-    text-align: center;
-    padding: 25px;
+    color: var(--muted);
     line-height: 1.8;
 }
 
-/* Responsive design */
+/* =====================================
+   11. FOOTER
+===================================== */
 
-@media (max-width: 768px) {
+footer {
+    background-color: var(--primary);
+    color: var(--white);
+
+    text-align: center;
+    padding: 30px 20px;
+
+    line-height: 1.9;
+}
+
+footer p:last-child {
+    color: #C5D6E0;
+    font-size: 14px;
+}
+#campusMap{
+    width:100%;
+    height: 450px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    overflow: hidden;
+}
+@media (max-width: 600px) {
+    #campusMap {
+        height: 350px;
+    }
+}
+/* =====================================
+   12. RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 850px) {
+
+    .navbar {
+        padding: 18px 4%;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .card-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
 
     .navbar {
         flex-direction: column;
-        gap: 20px;
+        gap: 15px;
     }
 
     .nav-links {
         flex-wrap: wrap;
         justify-content: center;
-        gap: 15px;
+        gap: 12px 20px;
     }
 
-    .hero h1 {
-        font-size: 30px;
+    .hero {
+        padding: 70px 20px;
     }
 
-    .search-section input {
-        width: 90%;
+    .hero p {
+        font-size: 15px;
     }
 
-    .card-container {
-        grid-template-columns: repeat(2, 1fr);
+    .map-section,
+    .facilities {
+        padding: 45px 5%;
     }
-}
 
-@media (max-width: 500px) {
+    .search-section {
+        margin: 40px auto;
+    }
 
     .card-container {
         grid-template-columns: 1fr;
     }
+
+    .map-placeholder {
+        min-height: 320px;
+        padding: 20px;
+    }
+
+    .services {
+        padding: 55px 7%;
+    }
+
+    .section-heading h2 {
+        font-size: 25px;
+    }
+
+    .filter-btn {
+        padding: 9px 13px;
+        font-size: 13px;
+    }
+}
+/* Smooth popup fade-out */
+.leaflet-popup {
+    transition: opacity 4s ease;
+}
+
+.leaflet-popup.fade-out {
+    opacity: 0;
 }

@@ -1,0 +1,66 @@
+{
+  "academicYear": "2024/2025 Undergraduate Catalogue research",
+  "sourceNote": "Student-friendly explanations from the supplied Student Academic Guide and Academic Information Website Page Planning document. Where the source did not provide a complete current regulation, this guide says to confirm with the Registrar.",
+  "topics": [
+    {
+      "title": "1. GPA and CGPA",
+      "paragraphs": [
+        "Grade Point Average (GPA) is the weighted average grade-point result for courses taken during one semester. Course grade points are weighted according to course credits.",
+        "General calculation: GPA = sum of (course grade point × course credit) ÷ total credits attempted in that semester.",
+        "Cumulative Grade Point Average (CGPA) is the overall weighted average across the included courses and completed semesters.",
+        "General calculation: CGPA = sum of (grade point × course credit) for all included courses ÷ total credits for those courses.",
+        "Illustrative example from the supplied guide: a combined weighted grade-point total of 42 over 15 credit units gives 42 ÷ 15 = 2.80. Actual results depend on the official grading scale and the student's program.",
+        "The supplied guide notes a JiT course-load approval condition: CGPA 2.5 or higher may be needed to request advisor approval for a course load above 19 hours in a long semester or above 8 hours in a summer term. This is not a universal GPA requirement for every student."
+      ]
+    },
+    {
+      "title": "2. Credit hours and ECTS",
+      "paragraphs": [
+        "A credit is a measure of the learning workload assigned to a course. Jimma University's 2024/2025 catalogue research says the university uses the European Credit Transfer and Accumulation System (ECTS).",
+        "ECTS includes more than classroom time: lectures, practical work, assignments, homework and independent study all contribute to workload.",
+        "The supplied guide states that 60/61 ECTS represent the workload of a full-time student for one academic year.",
+        "The catalogue's conversion to US Semester Credit Hours (SCH) is ECTS divided by two, rounded up. Examples: 4 ECTS = 2 SCH; 5 ECTS = 3 SCH; 6 ECTS = 3 SCH; 7 ECTS = 4 SCH. ECTS and SCH are not interchangeable."
+      ]
+    },
+    {
+      "title": "3. Course registration",
+      "paragraphs": [
+        "Course registration is the formal process by which an admitted student enrolls in courses for the coming semester or summer term. Registration is required before classes begin for each semester.",
+        "According to the supplied guide's 2024/2025 catalogue research, students should: check the academic calendar; consult the department or program coordinator; obtain and complete registration slips; get the required coordinator signature; submit copies to the relevant Registrar offices as directed; or register online using Student Registration System (SRS) credentials where available.",
+        "Keep proof of registration and verify that the selected courses appear correctly in the student record. Follow current Registrar instructions because procedures and dates may change."
+      ]
+    },
+    {
+      "title": "4. Prerequisites and corequisites",
+      "paragraphs": [
+        "A prerequisite is a course or academic requirement that must be successfully completed before registering for a later course.",
+        "A corequisite is a course that must be taken at the same time as another course, or must already have been completed, according to the curriculum.",
+        "The supplied guide gives FLEN 1011 as a prerequisite for FLEN 1012, and MATH 1041 as a prerequisite for MATH 2042. Follow the prerequisite and corequisite rules in your own degree curriculum.",
+        "The guide notes for JiT that if a student receives D or F in a prerequisite for a required course, the prerequisite must be retaken before enrolling in the required course."
+      ]
+    },
+    {
+      "title": "5. Academic probation",
+      "paragraphs": [
+        "Academic probation is a formal academic warning or status given to a student whose academic performance has fallen below the required standard. It indicates that the student must improve results and meet academic progress conditions to continue normally.",
+        "A student concerned about probation should contact their academic advisor and department, clarify which results caused the status, prepare an improvement plan, attend classes, complete assessments, and check the next semester's academic standing.",
+        "Important: the supplied 2024/2025 catalogue research did not identify a complete numerical GPA/CGPA threshold or a full university-wide probation formula. This guide therefore does not claim that one specific GPA automatically places every JU student on probation. Confirm the current rule with the college Registrar, department, and Senate legislation."
+      ]
+    },
+    {
+      "title": "6. Department placement",
+      "paragraphs": [
+        "Department placement is the process of assigning newly admitted students to degree programs or departments. The supplied catalogue research describes it as competitive and based on academic grades, student preferences, available places, and approved additional criteria.",
+        "For JiT's 13 undergraduate programs, the supplied research says students must pass first semester of first year and meet annual JiT cut-points. These include semester CGPA, university entrance examination results, and Engineering and Computer entrance examination results. Architecture applicants also need the department entrance examination.",
+        "The supplied guide says placement is processed through SRS and placement complaints should be addressed within one week after results are announced. Confirm the applicable current notice and deadline."
+      ]
+    },
+    {
+      "title": "7. Academic dismissal and advising",
+      "paragraphs": [
+        "Academic dismissal and academic advising are included among the academic topics identified in the supplied page-planning document. The supplied Student Academic Guide does not provide a complete, current numerical dismissal formula or detailed advising procedure.",
+        "For an individual case, consult the current Senate legislation, your academic advisor, department, and college/institute Registrar. Do not rely on an unofficial summary to determine your academic status."
+      ]
+    }
+  ]
+}

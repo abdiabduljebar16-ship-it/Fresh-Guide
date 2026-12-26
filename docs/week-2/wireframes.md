@@ -1,149 +1,92 @@
-# FreshGuide Website Wireframes
+FreshGuide Website Wireframes
 
-**Project:** FreshGuide
-**Prepared by:** Student 1 - Project Leader & UI/UX Designer
-**Version:** Updated to match the implemented website (Week 3)
+Project: FreshGuide
+Prepared by: Student 1 – Project Leader & UI/UX Designer
+Phase: Week 2 – Design
 
-## 1. Home Page (`index.html`)
+1. Home Page
 
-```
-+--------------------------------------------------+
-| FreshGuide  [Menu on phones]    Login | Sign Up  |
-| Home | Academics | Courses | Campus | Community  |
-+--------------------------------------------------+
-|        JIMMA INSTITUTE OF TECHNOLOGY             |
-|           Welcome to FreshGuide                  |
-|   [ What are you looking for?......][Search]     |
-|        (message appears here if no match)        |
-+--------------------------------------------------+
-| Academic Information                             |
-| [Departments] [GPA & Placement] [Resources]      |
-+--------------------------------------------------+
-| Explore Courses                                  |
-| [Course Catalog] [Semesters] [Credits]           |
-+--------------------------------------------------+
-| Campus Information                               |
-| [Campus Map] [Buildings] [Student Services]      |
-+--------------------------------------------------+
-| Student Community                                |
-| [Recent Questions] [Discussions] [Share]         |
-+--------------------------------------------------+
-| Footer: About | Quick Links | Resources | Contact|
-+--------------------------------------------------+
-```
++--------------------------------------+
+| FreshGuide              Login | Sign Up |
++--------------------------------------+
+| Home | Academics | Campus | Community |
++--------------------------------------+
+|                                      |
+|       Welcome to FreshGuide          |
+|                                      |
+|  Find academic and campus information|
+|  [ Search........................ ]  |
+|                                      |
++--------------------------------------+
+| Academic Information                 |
+| [Departments] [Courses]              |
++--------------------------------------+
+| Campus Information                   |
+| [Buildings] [Facilities]             |
++--------------------------------------+
+| Student Community                    |
+| [Recent Questions]                   |
++--------------------------------------+
+| Footer                               |
++--------------------------------------+
 
-## 2. Departments (`departments.html`)
+2. Academic Information Page
 
-```
-+--------------------------------------------------+
-| Header                                           |
-+--------------------------------------------------+
-| Departments                                      |
-| [ Search departments......................... ]  |
-| 4 departments found                              |
-| [Department card]  [Department card]             |
-| [Department card]  [Department card]             |
-+--------------------------------------------------+
-```
++--------------------------------------+
+| FreshGuide                           |
++--------------------------------------+
+| Academic Information                 |
+| [Search departments..............]   |
+|                                      |
+| Departments                          |
+| [Department 1]                       |
+| [Department 2]                       |
+| [Department 3]                       |
+|                                      |
+| Course Information                   |
+| [View Courses]                       |
++--------------------------------------+
 
-## 3. Courses (`courses.html`)
+3. Campus Information Page
 
-```
-+--------------------------------------------------+
-| Courses                                          |
-| [ Search course or code...... ] [Semester v]     |
-| Semester | Course          | Code | ECTS         |
-| Sem 1    | Course name     | TBD  | 5            |
-| Sem 2    | Course name     | TBD  | 5            |
-| Total ECTS shown: 25                             |
-+--------------------------------------------------+
-```
++--------------------------------------+
+| FreshGuide                           |
++--------------------------------------+
+| Campus Information                   |
+| [Search buildings.................]  |
+|                                      |
+| Campus Map                           |
+| [Map placeholder]                    |
+|                                      |
+| Buildings and Facilities             |
+| [Building 1] [Building 2]            |
+| [Student Services]                   |
++--------------------------------------+
 
-## 4. GPA and Placement (`gpa.html`)
+4. Student Community Page
 
-```
-+--------------------------------------------------+
-| GPA and Placement                                |
-| GPA calculator                                   |
-| [Course name] [ECTS] [Grade v] [Remove]  x5      |
-| [Previous CGPA]    [Previous total ECTS]         |
-| [Add course]  [Calculate GPA]                    |
-| Result: Semester GPA / New CGPA                  |
-+--------------------------------------------------+
-| Department placement (rules to be added)         |
-+--------------------------------------------------+
-| Academic resources (links)                       |
-+--------------------------------------------------+
-```
++--------------------------------------+
+| FreshGuide                           |
++--------------------------------------+
+| Student Community                    |
+| [Ask a Question]                     |
+|                                      |
+| Recent Questions                     |
+| [Question title]                     |
+| [View Answers]                       |
+|                                      |
+| [Question title]                     |
+| [View Answers]                       |
++--------------------------------------+
 
-## 5. Campus (`campus.html`)
+5. Design Notes
 
-```
-+--------------------------------------------------+
-| Campus                                           |
-| Campus map     [ Map image / placeholder ]       |
-| Buildings and facilities                         |
-| [ Search buildings............. ]                |
-| [Building card]   [Building card]                |
-| Student services (list)                          |
-+--------------------------------------------------+
-```
+- Use consistent navigation across pages.
+- Make layouts responsive for mobile and desktop.
+- Keep information easy to find.
+- Distinguish official academic information from student discussions.
+- Use clear buttons and readable text.
 
-## 6. Student Community (`community.html`)
+---
 
-```
-+--------------------------------------------------+
-| Student Community                                |
-| Ask a question                                   |
-| [Question........] [Category v] [Details....]    |
-| [Post question]                                  |
-+--------------------------------------------------+
-| Browse by topic                                  |
-| (All) (Academics) (Courses) (Campus) (Other)     |
-+--------------------------------------------------+
-| Recent questions                                 |
-| Title / category / asker / details               |
-| Note: peer advice, not official information      |
-+--------------------------------------------------+
-```
-
-## 7. Login (`login.html`)
-
-```
-+--------------------------------------------------+
-| Header                                           |
-|            +-----------------------+             |
-|            | Log in                |             |
-|            | Email    [..........] |             |
-|            | Password [..........] |             |
-|            | [ Log in ]            |             |
-|            | New? Create an account|             |
-|            +-----------------------+             |
-+--------------------------------------------------+
-```
-
-## 8. Sign Up (`register.html`)
-
-```
-+--------------------------------------------------+
-| Header                                           |
-|            +-----------------------+             |
-|            | Create your account   |             |
-|            | Full name [.........] |             |
-|            | Email     [.........] |             |
-|            | Password  [.........] |             |
-|            | Confirm   [.........] |             |
-|            | [ Create account ]    |             |
-|            | Have an account? Log in|            |
-|            +-----------------------+             |
-+--------------------------------------------------+
-```
-
-## 9. Design Notes
-
-- Same header on every page; the footer is on the home page
-- Responsive: the menu collapses below 768px, cards stack on phones
-- Pages with sample data show a notice box
-- Student answers are labelled as peer advice, separate from official information
-
-**Status:** Implemented front end - Week 3
+Status: Initial wireframe proposal – Week 2

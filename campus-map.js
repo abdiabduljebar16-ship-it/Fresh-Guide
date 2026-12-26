@@ -190,10 +190,14 @@ filterButtons.forEach(function(button) {
 
 });
 
-const map = L.map("campusMap");
+
+//map lock and unlock section
+const map = L.map("campusMap", {
+    scrollWheelZoom: false
+});
 
 // Set the initial map location and zoom level
-map.setView([7.6820, 36.8560], 16);
+//map.setView([7.6820, 36.8560], 16);
 
 // Load map tiles from OpenStreetMap
 L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
@@ -201,9 +205,49 @@ L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
 }).addTo(map);
 
+// Add distance scale to the map
+L.control.scale({
+    position: "bottomleft",
+    metric: true,
+    imperial: false
+}).addTo(map);
+
+const mapZoomToggle = document.getElementById("mapZoomToggle");
+const mapToggleText = document.querySelector(".map-toggle-text");
+
+mapZoomToggle.classList.add("locked");
+
+mapZoomToggle.addEventListener("click", function() {
+
+    if (map.scrollWheelZoom.enabled()) {
+
+        map.scrollWheelZoom.disable();
+
+        mapZoomToggle.classList.remove("unlocked");
+        mapZoomToggle.classList.add("locked");
+
+        mapToggleText.textContent = "Map locked";
+
+    } else {
+
+        map.scrollWheelZoom.enable();
+
+        mapZoomToggle.classList.remove("locked");
+        mapZoomToggle.classList.add("unlocked");
+
+        mapToggleText.textContent = "Map unlocked";
+
+    }
+
+});
+
+
+
 
 // Store all building markers
 const markers = {};
+const allMarkers = L.featureGroup();
+
 
 // Create markers for all buildings
 buildings.forEach(function(building) {
@@ -213,10 +257,11 @@ buildings.forEach(function(building) {
         const marker = L.marker([
             building.coordinates.latitude,
             building.coordinates.longitude
-        ]).addTo(map);
+        ]).addTo(allMarkers);
 
         markers[building.name] = marker;
 
+        // Attach popup information to the marker
         marker.bindPopup(`
             <h3>${building.name}</h3>
             <p>${building.description}</p>
@@ -227,18 +272,14 @@ buildings.forEach(function(building) {
 
             const popupElement = marker.getPopup().getElement();
 
-            // Remove an old fade effect
             popupElement.classList.remove("fade-out");
 
-            // Start fading after 3 seconds
             setTimeout(function() {
 
-                // Check that the popup is still open
                 if (marker.isPopupOpen()) {
 
                     popupElement.classList.add("fade-out");
 
-                    // Close after the fade finishes
                     setTimeout(function() {
                         marker.closePopup();
                     }, 1000);
@@ -252,3 +293,14 @@ buildings.forEach(function(building) {
     }
 
 });
+
+// Add all markers to the map
+allMarkers.addTo(map);
+const resetMapButton = document.getElementById("resetMap");
+
+resetMapButton.addEventListener("click", function() {
+    map.fitBounds(allMarkers.getBounds());
+});
+
+// Automatically adjust map to show all markers
+map.fitBounds(allMarkers.getBounds());

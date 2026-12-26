@@ -10,7 +10,7 @@
 .notice {
     background-color: #FFFFFF;
     border: 1px solid #E5EAF0;
-    border-left: 4px solid #16B8F9;
+    border-left: 4px solid #E9B65B;
     border-radius: 6px;
     padding: 14px 18px;
     color: #263445;
@@ -67,8 +67,8 @@
 
 .tag {
     display: inline-block;
-    background-color: #E6F7FE;
-    color: #087FA5;
+    background-color: #E3F4F4;
+    color: #0F6F71;
     font-size: 12px;
     font-weight: 600;
     padding: 3px 10px;

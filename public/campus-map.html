@@ -1,0 +1,350 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>JiT Campus Guide | FreshGuide</title>
+
+    <!-- Leaflet Map CSS -->
+    <link
+        rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    >
+
+    <!-- Main and Campus Map CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/campus-map.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="site-header">
+        <div class="site-nav">
+            <a class="logo" href="index.html">FreshGuide</a>
+
+            <nav aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="academic.html">Academic</a>
+                <a href="campus-map.html" aria-current="page">Campus</a>
+                <a href="community.html">Community</a>
+                <a class="nav-account" href="auth.html">
+                    Login / Sign Up
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Campus Map Introduction -->
+        <section class="hero">
+            <h1>Explore JiT Campus</h1>
+
+            <p>
+                Find important buildings, facilities and student
+                services at Jimma Institute of Technology.
+            </p>
+        </section>
+
+
+        <!-- Interactive Campus Map -->
+        <section class="map-section" id="map">
+
+            <div class="section-heading">
+                <h2>Campus Map</h2>
+                <p>
+                    Explore important locations and navigate around JiT.
+                </p>
+            </div>
+
+
+            <!-- GPS Location Controls -->
+            <div class="location-controls">
+
+                <button type="button" id="myLocation">
+                    <span aria-hidden="true">◎</span>
+                    My Location
+                </button>
+
+                <p id="locationStatus" role="status" aria-live="polite">
+                    Your current location has not been detected.
+                </p>
+
+            </div>
+
+
+            <!-- Destination and Navigation Controls -->
+            <div class="navigation-panel">
+
+                <h3>Where do you want to go?</h3>
+
+                <label for="destinationSearch">
+                    Search destination
+                </label>
+
+                <input
+                    type="search"
+                    id="destinationSearch"
+                    placeholder="Enter a building or facility..."
+                    autocomplete="off"
+                >
+
+                <!-- Destination Suggestions -->
+                <div
+                    id="destinationSuggestions"
+                    class="destination-suggestions"
+                    role="listbox"
+                    aria-label="Destination suggestions"
+                >
+                    <!-- JavaScript will display matching destinations here -->
+                </div>
+
+
+                <!-- Selected Destination -->
+                <div class="selected-destination">
+
+                    <p>Selected destination:</p>
+
+                    <strong id="selectedDestination">
+                        No destination selected
+                    </strong>
+
+                </div>
+
+
+                <!-- Navigation Actions -->
+                <div class="navigation-actions">
+
+                    <button type="button" id="startNavigation" disabled>
+                        Start Navigation
+                    </button>
+
+                    <button type="button" id="stopNavigation" disabled>
+                        Stop Navigation
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- Walking Route Information -->
+            <div
+                id="routeInformation"
+                class="route-information"
+                aria-live="polite"
+            >
+
+                <h3>Walking Directions</h3>
+
+                <p id="routeStatus">
+                    Select a destination to begin.
+                </p>
+
+                <div class="route-details">
+
+                    <div>
+                        <span>Distance</span>
+                        <strong id="routeDistance">--</strong>
+                    </div>
+
+                    <div>
+                        <span>Estimated walking time</span>
+                        <strong id="routeDuration">--</strong>
+                    </div>
+
+                </div>
+
+                <p id="routeInstruction">
+                    Your walking directions will appear here.
+                </p>
+
+            </div>
+
+
+            <!-- Map Container -->
+            <div class="map-container">
+
+                <!-- Map Zoom Lock -->
+                <button
+                    type="button"
+                    id="mapZoomToggle"
+                    class="map-toggle"
+                    aria-label="Toggle map scroll-wheel zoom"
+                    aria-pressed="false"
+                >
+
+                    <span class="map-toggle-icon">⌖</span>
+
+                    <span class="map-toggle-text">
+                        Map locked
+                    </span>
+
+                    <span class="toggle-switch">
+                        <span class="toggle-circle"></span>
+                    </span>
+
+                </button>
+
+
+                <!-- Reset Map -->
+                <button type="button" id="resetMap">
+                    Show Entire Campus
+                </button>
+
+
+                <!-- Recenter User Location -->
+                <button
+                    type="button"
+                    id="recenterMap"
+                    disabled
+                >
+                    Recenter My Location
+                </button>
+
+
+                <!-- Actual Leaflet Map -->
+                <div
+                    id="campusMap"
+                    role="application"
+                    aria-label="Interactive map of Jimma Institute of Technology campus"
+                ></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Building Search and Filters -->
+        <section class="search-section" id="buildings">
+
+            <div class="section-heading">
+                <h2>Find Your Destination</h2>
+
+                <p>
+                    Search for buildings and filter by category.
+                </p>
+            </div>
+
+
+            <input
+                type="search"
+                id="searchInput"
+                placeholder="Search for a building or facility..."
+                aria-label="Search buildings and facilities"
+            >
+
+
+            <!-- Building Categories -->
+            <div class="filter-buttons">
+
+                <button
+                    type="button"
+                    class="filter-btn active"
+                    data-category="All"
+                    aria-pressed="true"
+                >
+                    All
+                </button>
+
+                <button
+                    type="button"
+                    class="filter-btn"
+                    data-category="Academic"
+                    aria-pressed="false"
+                >
+                    Academic
+                </button>
+
+                <button
+                    type="button"
+                    class="filter-btn"
+                    data-category="Administrative"
+                    aria-pressed="false"
+                >
+                    Administrative
+                </button>
+
+                <button
+                    type="button"
+                    class="filter-btn"
+                    data-category="Student Services"
+                    aria-pressed="false"
+                >
+                    Student Services
+                </button>
+
+                <button
+                    type="button"
+                    class="filter-btn"
+                    data-category="Sports"
+                    aria-pressed="false"
+                >
+                    Sports
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- Building and Facility Cards -->
+        <section class="facilities" id="facilities">
+
+            <div class="section-heading">
+                <h2>Buildings and Facilities</h2>
+
+                <p>
+                    Discover important places around the campus.
+                </p>
+            </div>
+
+
+            <div class="card-container" id="buildingList">
+                <!-- JavaScript will display building cards here -->
+            </div>
+
+        </section>
+
+
+        <!-- Student Services -->
+        <section class="services" id="services">
+
+            <div class="section-heading">
+                <h2>Student Services</h2>
+
+                <p>
+                    Find information about important services
+                    available to JiT students.
+                </p>
+            </div>
+
+            <p>
+                Information about registration, academic resources,
+                accommodation and other student services will
+                be provided here.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>FreshGuide | Jimma Institute of Technology</p>
+        <p>Helping freshmen navigate university life.</p>
+    </footer>
+
+
+    <!-- Leaflet JavaScript -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <!-- Campus Map JavaScript -->
+    <script src="js/campus-map.js"></script>
+
+</body>
+</html>

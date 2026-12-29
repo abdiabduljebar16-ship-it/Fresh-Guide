@@ -1,0 +1,77 @@
+{
+  "academicYear": "2024/2025 Undergraduate Catalogue research",
+  "importantFinding": "The supplied research did not verify one fixed numerical GPA cut-off for every undergraduate department. Placement is competitive and depends on grades, student preferences, program capacity and approved additional requirements.",
+  "criteria": [
+    {
+      "title": "Academic performance",
+      "description": "Applicants compete using their grades and academic results."
+    },
+    {
+      "title": "Student preference",
+      "description": "Students submit preferred disciplines. If they cannot be placed in their first choice, they may be considered for later choices."
+    },
+    {
+      "title": "Program capacity",
+      "description": "When applications exceed available places, selection is competitive."
+    },
+    {
+      "title": "Additional requirements",
+      "description": "An academic unit may require passes in particular subjects or additional test results, subject to approval by the Academic Placement Committee and Senate."
+    },
+    {
+      "title": "Tie-breaking",
+      "description": "When applicants have the same grade and preference, stronger results in relevant specific entrance requirements may receive priority."
+    },
+    {
+      "title": "Special provisions",
+      "description": "The catalogue mentions affirmative-action provisions for female students and socially disadvantaged groups."
+    },
+    {
+      "title": "Appeal",
+      "description": "The catalogue states that placement complaints should be addressed within one week after placement results are announced."
+    },
+    {
+      "title": "Administration",
+      "description": "The catalogue states that placement is processed through the Student Record System (SRS)."
+    }
+  ],
+  "jit": [
+    "The supplied 2024/2025 catalogue research describes a specific process for JiT's 13 undergraduate programs.",
+    "Students must pass the first semester of their first year and meet the annual JiT cut-points before enrolling in a specific program.",
+    "The cut-point calculation includes first-semester CGPA, Ethiopian University Entrance Examination results, and Engineering and Computer entrance examination results.",
+    "Architecture applicants must also pass the entrance examination set by the Department of Architecture and Urban Planning.",
+    "The catalogue research does not provide permanent numerical cut-points for each JiT department. Check the annual official notice."
+  ],
+  "admissionRoutes": [
+    {
+      "title": "Regular first-year admission",
+      "description": "Completion of preparatory education and the required pass mark in the Ethiopian University Entrance Examination (EUEE), or an equivalent qualification recognized by the Ministry of Education. The reviewed catalogue does not state one GPA cut-off for each department for this route."
+    },
+    {
+      "title": "Advanced standing / transfer",
+      "description": "At least one year of study at an institution of equivalent standard and a minimum CGPA of 2.00, plus special requirements of the college or department and availability of places."
+    },
+    {
+      "title": "Admission with a diploma",
+      "description": "A minimum CGPA of 2.00 upon graduation is stated for eligible diploma holders; other relevant conditions may apply."
+    },
+    {
+      "title": "BSc graduates applying to Medical School",
+      "description": "The reviewed catalogue states a minimum CGPA of 2.5 on completion of the first degree, together with an employer permission/recommendation letter and special college criteria."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Jimma University Registrar Office",
+      "url": "https://ju.edu.et/registrar-office/"
+    },
+    {
+      "label": "Jimma University Senate Legislation",
+      "url": "https://ju.edu.et/senate-legislation/"
+    },
+    {
+      "label": "Jimma University official website",
+      "url": "https://ju.edu.et/"
+    }
+  ]
+}

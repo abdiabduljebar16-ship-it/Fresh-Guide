@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the academic units and first-degree programs listed in the supplied university directory research.">
+  <title>Departments & programs | Fresh-Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/shared.js" defer></script>
+  <script src="../js/departments.js" defer></script>
+</head>
+<body>
+  <div id="site-header"></div>
+  <main>
+    <section class="page-hero"><div class="container"><p class="eyebrow">JIMMA UNIVERSITY · ACADEMIC INFORMATION</p><h1>Departments & programs</h1><p>Explore the academic units and first-degree programs listed in the supplied university directory research.</p></div></section>
+    <section class="section container">
+
+    <div class="toolbar">
+      <label class="field grow"><span>Search departments or programs</span><input id="department-search" type="search" placeholder="e.g. Software Engineering"></label>
+      <label class="field"><span>Academic unit</span><select id="unit-filter"><option value="all">All academic units</option></select></label>
+    </div>
+    <p id="department-count" class="muted small" aria-live="polite"></p>
+    <div id="department-list" class="unit-list"><div class="loading">Loading departments…</div></div>
+    <div class="notice-card"><strong>Data note</strong><p>Program names and departmental structures can change. Items marked “Confirm title” or “Confirm offering” require verification with the relevant college/institute or Registrar before publication as confirmed offerings.</p></div>
+
+    </section>
+  </main>
+  <div id="site-footer"></div>
+</body>
+</html>

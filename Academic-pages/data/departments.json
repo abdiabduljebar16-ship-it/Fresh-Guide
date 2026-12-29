@@ -1,0 +1,470 @@
+{
+  "academicYear": "2024/2025 research basis — verify current offerings",
+  "sourceNote": "Compiled from the supplied First-Degree Departments and Academic Programs document. Confirm current names, structures, and program offerings with Jimma University Registrar and the relevant academic unit.",
+  "units": [
+    {
+      "name": "Jimma Institute of Technology (JiT)",
+      "area": "Engineering and Technology",
+      "description": "Focuses on engineering, computing, information technology and technological innovation.",
+      "departments": [
+        {
+          "name": "Software Engineering",
+          "description": "Designs, develops, tests and maintains software systems.",
+          "programs": "BSc in Software Engineering",
+          "status": ""
+        },
+        {
+          "name": "Computer Science",
+          "description": "Studies computing principles, algorithms, programming and computer systems.",
+          "programs": "BSc in Computer Science",
+          "status": ""
+        },
+        {
+          "name": "Information Technology",
+          "description": "Focuses on computer networks, IT infrastructure and information systems.",
+          "programs": "BSc in Information Technology",
+          "status": ""
+        },
+        {
+          "name": "Information Science",
+          "description": "Deals with information organization, management and information systems.",
+          "programs": "BSc in Information Science",
+          "status": ""
+        },
+        {
+          "name": "Civil Engineering",
+          "description": "Designs and constructs buildings, roads and infrastructure.",
+          "programs": "BSc in Civil Engineering",
+          "status": ""
+        },
+        {
+          "name": "Electrical and Computer Engineering",
+          "description": "Studies electrical systems, electronics, computing and communications.",
+          "programs": "BSc in Electrical and Computer Engineering",
+          "status": ""
+        },
+        {
+          "name": "Mechanical Engineering",
+          "description": "Focuses on machine design, production and maintenance.",
+          "programs": "BSc in Mechanical Engineering",
+          "status": ""
+        },
+        {
+          "name": "Architecture and Urban Planning",
+          "description": "Deals with building design, urban development and spatial planning.",
+          "programs": "BSc in Architecture and Urban Planning",
+          "status": ""
+        },
+        {
+          "name": "Biomedical Engineering",
+          "description": "Applies engineering principles to medical equipment and healthcare technology.",
+          "programs": "BSc in Biomedical Engineering",
+          "status": ""
+        },
+        {
+          "name": "Chemical Engineering",
+          "description": "Focuses on industrial chemical processes and production.",
+          "programs": "BSc in Chemical Engineering",
+          "status": ""
+        },
+        {
+          "name": "Hydraulic and Water Resources Engineering",
+          "description": "Studies water management, hydraulic structures and water resources.",
+          "programs": "BSc in Hydraulic and Water Resources Engineering",
+          "status": ""
+        },
+        {
+          "name": "Water Supply and Environmental Engineering",
+          "description": "Focuses on water supply, sanitation and environmental protection.",
+          "programs": "BSc in Water Supply and Environmental Engineering",
+          "status": ""
+        },
+        {
+          "name": "Materials Science and Engineering",
+          "description": "Studies properties, development and applications of engineering materials.",
+          "programs": "BSc in Materials Science and Engineering",
+          "status": ""
+        },
+        {
+          "name": "Aerospace Engineering",
+          "description": "Studies aircraft, aerospace systems and related technologies.",
+          "programs": "BSc in Aerospace Engineering",
+          "status": ""
+        }
+      ]
+    },
+    {
+      "name": "Institute of Health Sciences",
+      "area": "Medicine and Health",
+      "description": "Focuses on medical education, disease prevention, healthcare services, clinical training and public health.",
+      "departments": [
+        {
+          "name": "Medicine",
+          "description": "Trains medical professionals to diagnose, treat and prevent diseases.",
+          "programs": "MD in Medicine",
+          "status": ""
+        },
+        {
+          "name": "Dentistry",
+          "description": "Focuses on oral health, dental diseases and treatment.",
+          "programs": "Degree in Dentistry",
+          "status": "confirm"
+        },
+        {
+          "name": "Nursing",
+          "description": "Prepares professionals to provide patient care in hospitals and communities.",
+          "programs": "BSc in Nursing",
+          "status": ""
+        },
+        {
+          "name": "Midwifery",
+          "description": "Focuses on maternal health, pregnancy, childbirth and newborn care.",
+          "programs": "BSc in Midwifery",
+          "status": ""
+        },
+        {
+          "name": "Pharmacy",
+          "description": "Studies medicines, their use, preparation and patient safety.",
+          "programs": "BSc in Pharmacy",
+          "status": ""
+        },
+        {
+          "name": "Medical Laboratory Sciences",
+          "description": "Focuses on laboratory testing and disease diagnosis.",
+          "programs": "BSc in Medical Laboratory Sciences",
+          "status": ""
+        },
+        {
+          "name": "Anesthesia",
+          "description": "Prepares professionals to support patients during surgery and anesthesia care.",
+          "programs": "BSc in Anesthesia",
+          "status": ""
+        },
+        {
+          "name": "Environmental Health",
+          "description": "Focuses on sanitation, environmental risks and public health protection.",
+          "programs": "BSc in Environmental Health",
+          "status": ""
+        },
+        {
+          "name": "Public Health",
+          "description": "Studies disease prevention and improvement of community health.",
+          "programs": "BSc in Public Health",
+          "status": ""
+        },
+        {
+          "name": "Physiotherapy",
+          "description": "Focuses on rehabilitation and recovery of physical movement.",
+          "programs": "BSc in Physiotherapy",
+          "status": ""
+        },
+        {
+          "name": "Operation Theatre Nursing",
+          "description": "Provides specialized nursing care during surgical procedures.",
+          "programs": "Undergraduate program; exact title to confirm",
+          "status": "confirm"
+        },
+        {
+          "name": "Neonatal Nursing",
+          "description": "Focuses on the care of newborn babies, including those needing special care.",
+          "programs": "Undergraduate program; exact title to confirm",
+          "status": "confirm"
+        }
+      ]
+    },
+    {
+      "name": "College of Agriculture and Veterinary Medicine (JUCAVM)",
+      "area": "Agriculture and Animal Health",
+      "description": "Focuses on agricultural development, animal health, food production, natural resource management and veterinary services.",
+      "departments": [
+        {
+          "name": "Plant Science",
+          "description": "Studies crop production, plant growth and agricultural productivity.",
+          "programs": "BSc in Plant Science",
+          "status": ""
+        },
+        {
+          "name": "Horticulture",
+          "description": "Focuses on fruits, vegetables, flowers and other horticultural crops.",
+          "programs": "BSc in Horticulture",
+          "status": ""
+        },
+        {
+          "name": "Animal Science",
+          "description": "Studies animal production, breeding, nutrition and management.",
+          "programs": "BSc in Animal Science",
+          "status": ""
+        },
+        {
+          "name": "Veterinary Medicine",
+          "description": "Focuses on animal diseases, diagnosis, treatment and prevention.",
+          "programs": "DVM in Veterinary Medicine",
+          "status": ""
+        },
+        {
+          "name": "Animal Health",
+          "description": "Studies animal healthcare and livestock disease prevention.",
+          "programs": "BSc in Animal Health",
+          "status": ""
+        },
+        {
+          "name": "Agricultural Economics",
+          "description": "Studies agricultural markets, farm management and policy.",
+          "programs": "BSc in Agricultural Economics",
+          "status": ""
+        },
+        {
+          "name": "Agribusiness and Value Chain Management",
+          "description": "Focuses on agricultural businesses, marketing and distribution.",
+          "programs": "BSc in Agribusiness and Value Chain Management",
+          "status": ""
+        },
+        {
+          "name": "Natural Resources Management",
+          "description": "Focuses on sustainable management of forests, land and water.",
+          "programs": "BSc in Natural Resources Management",
+          "status": ""
+        },
+        {
+          "name": "Food Science and Post-Harvest Technology",
+          "description": "Studies food processing, preservation, safety and quality.",
+          "programs": "BSc in Food Science and Post-Harvest Technology",
+          "status": ""
+        },
+        {
+          "name": "Rural Development and Agricultural Extension",
+          "description": "Focuses on rural livelihoods and sharing agricultural knowledge with farmers.",
+          "programs": "BSc in Rural Development and Agricultural Extension",
+          "status": ""
+        }
+      ]
+    },
+    {
+      "name": "College of Business and Economics",
+      "area": "Business and Economics",
+      "description": "Focuses on business administration, financial management, economics, banking and tourism.",
+      "departments": [
+        {
+          "name": "Accounting and Finance",
+          "description": "Focuses on financial reporting, auditing, budgeting and financial management.",
+          "programs": "BA in Accounting and Finance",
+          "status": ""
+        },
+        {
+          "name": "Economics",
+          "description": "Studies production, consumption, markets and economic growth.",
+          "programs": "BA in Economics",
+          "status": ""
+        },
+        {
+          "name": "Management",
+          "description": "Focuses on planning, organizing, leadership and managing organizations.",
+          "programs": "BA in Management",
+          "status": ""
+        },
+        {
+          "name": "Banking and Finance",
+          "description": "Studies banking operations, financial institutions and financial services.",
+          "programs": "BA in Banking and Finance",
+          "status": ""
+        },
+        {
+          "name": "Hospitality and Tourism Management",
+          "description": "Focuses on hotel management, tourism and hospitality operations.",
+          "programs": "BA in Hospitality and Tourism Management",
+          "status": ""
+        }
+      ]
+    },
+    {
+      "name": "College of Natural Sciences",
+      "area": "Natural and Physical Sciences",
+      "description": "Focuses on scientific education and research in biology, chemistry, physics, mathematics and statistics.",
+      "departments": [
+        {
+          "name": "Biology",
+          "description": "Studies living organisms, their structures, functions and environments.",
+          "programs": "BSc in Biology; BEd in Biology",
+          "status": ""
+        },
+        {
+          "name": "Chemistry",
+          "description": "Studies substances, chemical reactions and properties of matter.",
+          "programs": "BSc in Chemistry; BEd in Chemistry",
+          "status": ""
+        },
+        {
+          "name": "Mathematics",
+          "description": "Focuses on numbers, structures, equations and mathematical problem-solving.",
+          "programs": "BSc in Mathematics; BEd in Mathematics",
+          "status": ""
+        },
+        {
+          "name": "Physics",
+          "description": "Studies matter, energy, motion and the laws of nature.",
+          "programs": "BSc in Physics; BEd in Physics",
+          "status": ""
+        },
+        {
+          "name": "Statistics",
+          "description": "Focuses on collecting, analyzing and interpreting numerical data.",
+          "programs": "BSc in Statistics",
+          "status": ""
+        },
+        {
+          "name": "Sport Science",
+          "description": "Studies physical activity, sports performance and human movement.",
+          "programs": "BSc in Sport Science; BEd in Sport Science",
+          "status": ""
+        }
+      ]
+    },
+    {
+      "name": "College of Social Sciences and Humanities",
+      "area": "Social Sciences and Humanities",
+      "description": "Focuses on languages, culture, history, geography, communication and social development.",
+      "departments": [
+        {
+          "name": "Afan Oromo and Literature",
+          "description": "Studies Afan Oromo language, literature and communication.",
+          "programs": "BA/BEd in Afan Oromo and Literature",
+          "status": ""
+        },
+        {
+          "name": "English Language and Literature",
+          "description": "Focuses on English language, literature, writing and communication.",
+          "programs": "BA/BEd in English Language and Literature",
+          "status": ""
+        },
+        {
+          "name": "Amharic Language and Literature",
+          "description": "Studies Amharic language, literature and cultural expression.",
+          "programs": "BA/BEd in Amharic Language and Literature",
+          "status": ""
+        },
+        {
+          "name": "Geography and Environmental Studies",
+          "description": "Studies geographical environments, human activities and environmental issues.",
+          "programs": "BA/BEd in Geography and Environmental Studies",
+          "status": ""
+        },
+        {
+          "name": "History and Heritage Management",
+          "description": "Studies historical events, cultural heritage and preservation.",
+          "programs": "BA/BEd in History and Heritage Management",
+          "status": ""
+        },
+        {
+          "name": "Media and Communication Studies",
+          "description": "Focuses on journalism, media production and communication.",
+          "programs": "BA in Media and Communication Studies",
+          "status": ""
+        },
+        {
+          "name": "Music",
+          "description": "Studies musical performance, theory and cultural traditions.",
+          "programs": "BA in Music",
+          "status": ""
+        },
+        {
+          "name": "Oromo Folklore and Literature",
+          "description": "Studies Oromo oral traditions, folklore and literary heritage.",
+          "programs": "BA in Oromo Folklore and Literature",
+          "status": ""
+        },
+        {
+          "name": "Social Anthropology",
+          "description": "Studies human societies, cultures and social relationships.",
+          "programs": "BA in Social Anthropology",
+          "status": ""
+        },
+        {
+          "name": "Social Work",
+          "description": "Focuses on supporting individuals, families and communities.",
+          "programs": "BA in Social Work",
+          "status": ""
+        },
+        {
+          "name": "Sociology",
+          "description": "Studies society, social institutions, relationships and social problems.",
+          "programs": "BA in Sociology",
+          "status": ""
+        },
+        {
+          "name": "Theatre Arts",
+          "description": "Focuses on acting, theatre production and dramatic arts.",
+          "programs": "BA in Theatre Arts",
+          "status": ""
+        },
+        {
+          "name": "Visual Arts",
+          "description": "Studies artistic expression, visual design and creative production.",
+          "programs": "BA in Visual Arts",
+          "status": ""
+        }
+      ]
+    },
+    {
+      "name": "College of Law and Governance",
+      "area": "Law and Governance",
+      "description": "Focuses on legal education, governance, public administration, human rights and development.",
+      "departments": [
+        {
+          "name": "Law",
+          "description": "Studies legal systems, legislation, constitutional law and justice.",
+          "programs": "LLB in Law",
+          "status": ""
+        },
+        {
+          "name": "Governance and Development Studies",
+          "description": "Focuses on public governance, development policies and institutions.",
+          "programs": "BA in Governance and Development Studies",
+          "status": ""
+        },
+        {
+          "name": "Civics",
+          "description": "Studies citizenship, democracy, human rights and civic responsibilities.",
+          "programs": "BA/BEd in Civics",
+          "status": ""
+        }
+      ]
+    },
+    {
+      "name": "College of Education and Behavioral Sciences",
+      "area": "Education and Psychology",
+      "description": "Focuses on education, psychology, teaching, learning and human behavior.",
+      "departments": [
+        {
+          "name": "Psychology",
+          "description": "Studies human behavior, emotions, thinking and mental processes.",
+          "programs": "BA in Psychology",
+          "status": ""
+        },
+        {
+          "name": "Educational Planning and Management",
+          "description": "Focuses on educational leadership, school administration and planning.",
+          "programs": "BA in Educational Planning and Management",
+          "status": ""
+        },
+        {
+          "name": "Teacher Education and Curriculum Studies",
+          "description": "Focuses on teacher preparation, teaching methods and curriculum development.",
+          "programs": "Supports undergraduate teacher education programs; exact degree titles vary",
+          "status": "confirm"
+        },
+        {
+          "name": "Special Needs and Inclusive Education",
+          "description": "Focuses on supporting learners with disabilities and diverse educational needs.",
+          "programs": "BA in Special Needs and Inclusive Education",
+          "status": ""
+        },
+        {
+          "name": "Early Childhood Care and Education",
+          "description": "Focuses on the development, education and care of young children.",
+          "programs": "BA in Early Childhood Care and Education",
+          "status": ""
+        }
+      ]
+    }
+  ]
+}

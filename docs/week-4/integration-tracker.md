@@ -34,7 +34,7 @@
 | I-03 | Homepage links are dead until modules 2, 4 and 5 are merged | Students 2, 4, 5 | Open |
 | I-04 | PR #4 says "Jimma University"; the project name is Jimma Institute of Technology | Student 2 | Open |
 | I-05 | PR #3 is an exact revert of `429db2a` (5 files, 561 lines). My "changes requested" review was a mistake: the deletions are the purpose of the revert | Student 1 | Open |
-| I-06 | Homepage is missing SRS items: tagline, notices, latest questions, official-information disclaimer | Student 1 | Open |
+| I-06 | Homepage SRS items: tagline and official-information disclaimer added (commit fb984f0). Still open: "latest questions" and "important notices", which need Student 4 data and the Student 5 API | Student 1, Students 4 and 5 | Partly done |
 | I-07 | `Academic-pages/css/style.css` and `campus-map.css` are separate stylesheets; colors and fonts must match the design system | Students 2, 3 | Open |
 | I-08 | Information pages must show source and academic year for verified facts (SRS FR-05) | Students 2, 3 | Open |
 

@@ -883,3 +883,36 @@ img {
     color: #0F6F71;
     text-decoration: underline;
 }
+
+/* =========================
+   TAGLINE AND DISCLAIMER
+========================= */
+
+.hero-tagline {
+    color: #0F6F71;
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.disclaimer {
+    background-color: #FFFFFF;
+    border-left: 4px solid #E9B65B;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 18px 24px;
+    color: #263445;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+@media (max-width: 576px) {
+    .hero-tagline {
+        font-size: 16px;
+    }
+
+    .disclaimer {
+        margin: 30px 5%;
+        padding: 16px 18px;
+    }
+}

@@ -30,10 +30,10 @@
 | ID | Issue | Owner | Status |
 | --- | --- | --- | --- |
 | I-01 | Duplicate `const` in `script.js` stopped all JavaScript | Student 1 | Fixed |
-| I-02 | `main` has a `public/` folder with its own `index.html`; our homepage is in the root | Team | Open |
+| I-02 | Commit `429db2a` ("frontend only", yared394) wrongly added 5 files in `public/` to `main`; PR #3 reverts it. Students 3 and 4 now also build inside `public/` | Yared, Students 3 and 4 | Open |
 | I-03 | Homepage links are dead until modules 2, 4 and 5 are merged | Students 2, 4, 5 | Open |
 | I-04 | PR #4 says "Jimma University"; the project name is Jimma Institute of Technology | Student 2 | Open |
-| I-05 | PR #3 (Revert "frontend only") deletes 561 lines; changes requested | PR author | Open |
+| I-05 | PR #3 is an exact revert of `429db2a` (5 files, 561 lines). My "changes requested" review was a mistake: the deletions are the purpose of the revert | Student 1 | Open |
 | I-06 | Homepage is missing SRS items: tagline, notices, latest questions, official-information disclaimer | Student 1 | Open |
 | I-07 | `Academic-pages/css/style.css` and `campus-map.css` are separate stylesheets; colors and fonts must match the design system | Students 2, 3 | Open |
 | I-08 | Information pages must show source and academic year for verified facts (SRS FR-05) | Students 2, 3 | Open |

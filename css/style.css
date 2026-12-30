@@ -860,3 +860,26 @@ img {
 .menu-toggle.active span:nth-child(3) {
     transform: translateY(-8px) rotate(-45deg);
 }
+/* =========================
+   HOMEPAGE EXTRAS
+========================= */
+
+.search-message {
+    color: #B42318;
+    font-size: 14px;
+    margin-top: 12px;
+}
+
+.academic-card h3 a,
+.course-card h3 a,
+.campus-card h3 a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.academic-card h3 a:hover,
+.course-card h3 a:hover,
+.campus-card h3 a:hover {
+    color: #0F6F71;
+    text-decoration: underline;
+}

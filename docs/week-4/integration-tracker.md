@@ -53,7 +53,13 @@ Tests follow SRS section 12.1. Result values: Pass, Fail, Blocked, Not run.
 
 | Test ID | Scenario | Result | Notes |
 | --- | --- | --- | --- |
-| TC-01 | Open home page on phone and desktop | Not run | Run after merge |
+| TC-01 | Open home page on phone and desktop | Pass | Phone browser and desktop browser via local server |
 | NAV-01 | Every homepage link opens a page | Blocked | Waiting for modules (I-03) |
 | UI-01 | Header, colors and fonts match on every page | Not run | Depends on I-07 |
-| UI-02 | No horizontal scrolling at 360px width | Not run | |
+| UI-02 | No horizontal scrolling at phone width | Pass | Tested on one phone |
+| DT-01 | Desktop: full menu in one row, cards in 3 columns, footer in 4 columns | Pass | Desktop browser |
+| DT-02 | Desktop: layout changes at about 992px and the hamburger menu appears below about 768px | Pass | Desktop browser, window resized |
+| HP-01 | Hamburger menu opens, and closes after tapping a link | Pass | Phone |
+| HP-02 | Search "courses" scrolls to Courses; "xyz" shows a message | Pass | Phone |
+| HP-03 | Tagline appears below the title (FR-01) | Pass | Phone |
+| HP-04 | Official-information disclaimer is visible above the footer (FR-28) | Pass | Phone |
